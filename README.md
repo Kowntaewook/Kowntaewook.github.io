@@ -1,2 +1,5 @@
-# Kowntaewook.github.io
-Personal portfolio of Taewook Kwon — digital forensics and security research.
+# Taewook Kwon
+
+Personal portfolio in digital forensics, reverse engineering, and security research.
+
+Live site: https://kowntaewook.github.io/

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en" data-type="service" data-radius="sharp" data-motion="subtle">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="page-type" content="service" />
+    <meta name="site-kind" content="other" />
+    <meta name="theme-color" content="#0b0c0d" />
+    <meta name="description" content="Taewook Kwon's work in digital forensics, reverse engineering, and security automation." />
+    <meta property="og:title" content="Taewook Kwon | Digital Forensics" />
+    <meta property="og:description" content="Selected projects in digital forensics, reverse engineering, and security automation." />
+    <meta property="og:type" content="website" />
+    <title>Taewook Kwon | Digital Forensics</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./language.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="identity">
+          <h1>Taewook Kwon</h1>
+          <span lang="ko">권태욱</span>
+        </div>
+        <nav aria-label="Primary links">
+          <a href="https://dfir.enn.kr" rel="noopener noreferrer">Blog</a>
+          <a href="https://github.com/Kowntaewook" rel="noopener noreferrer">GitHub</a>
+          <a href="./assets/Taewook_Kwon_CV.pdf">CV</a>
+          <button id="language-toggle" class="language-toggle" type="button" aria-label="Switch to Korean" aria-pressed="false"><span class="lang-en">EN</span><span aria-hidden="true">/</span><span class="lang-ko">KO</span></button>
+        </nav>
+      </header>
+
+      <main id="content">
+        <section class="about" aria-labelledby="about-title">
+          <div class="about-copy">
+            <h2 id="about-title">About</h2>
+            <p>I am a student at Gyeongbuk Software Meister High School.</p>
+            <p>I build tools for digital investigations and study the traces left by software and security incidents. My work spans memory forensics, cross-source evidence analysis, and vulnerability research.</p>
+          </div>
+          <div class="portrait-frame">
+            <img src="./assets/portrait.jpg" width="256" height="316" alt="Portrait of Taewook Kwon" fetchpriority="high" />
+          </div>
+        </section>
+
+        <section class="work" id="work" aria-labelledby="work-title">
+          <h2 id="work-title">Selected work</h2>
+          <ul class="work-list">
+            <li class="work-item">
+              <div class="work-content">
+                <h3>MCPTrace</h3>
+                <p class="work-meta">Individual project · Memory forensics</p>
+                <p class="work-desc">A Volatility 3 plugin for finding MCP and JSON-RPC message candidates in Windows and Linux memory images. It preserves the original bytes, process ID, virtual address, and hash so an analyst can verify each finding; a recovered message alone does not prove transmission.</p>
+                <div class="work-links"><a href="https://github.com/Kowntaewook/MCPTrace">GitHub &amp; validation</a><a href="https://app.notion.com/p/4149ecccd0ca8028b54acf4436a38714">Project page</a></div>
+              </div>
+            </li>
+            <li class="work-item">
+              <div class="work-content">
+                <h3>TorSessionTrace</h3>
+                <p class="work-meta">Individual project · Browser memory research</p>
+                <p class="work-desc">A Volatility 3 plugin that extracts URL and v3 .onion strings from selected processes in Windows and Linux RAM images. Controlled browser captures show why a string in memory must not be treated as proof that a page was visited.</p>
+                <div class="work-links"><a href="https://github.com/Kowntaewook/TorsessionTrace">GitHub &amp; research results</a></div>
+              </div>
+            </li>
+            <li class="work-item">
+              <div class="work-content">
+                <h3>IWANTGOHOME</h3>
+                <p class="work-meta">Individual project · Security automation</p>
+                <p class="work-desc">A security research framework for organizing candidate findings, scoped local validation, release monitoring, and disclosure reports. Programs and observation sessions require explicit approval; its Scout stage ranks proposals from existing evidence without sending external requests.</p>
+                <div class="work-links"><a href="https://github.com/Kowntaewook/IWANTGOHOME">GitHub &amp; documentation</a><a href="https://app.notion.com/p/3f79ecccd0ca8026a4d6f610e1bb200c">Project page</a></div>
+              </div>
+            </li>
+            <li class="work-item">
+              <div class="work-content">
+                <h3>APEX</h3>
+                <p class="work-meta">Team project · Digital forensics</p>
+                <p class="work-desc">An integrated workspace for evidence registration, file system and Windows artifact analysis, search, timelines, reporting, and integrity management. I designed the overall architecture and developed the core analysis engine.</p>
+                <div class="work-links"><a href="https://app.notion.com/p/3f79ecccd0ca80f7a38afb35583ff9b0">Project page</a></div>
+              </div>
+            </li>
+            <li class="work-item">
+              <div class="work-content">
+                <h3>Pack2TheRoot Analysis</h3>
+                <p class="work-meta">Vulnerability analysis · 2026</p>
+                <p class="work-desc">An analysis of PackageKit's Pack2TheRoot local privilege escalation. I traced the transaction flag and authorization race through the vulnerable and patched code, reproduced the issue in a lab, and documented indicators and mitigations.</p>
+                <div class="work-links"><a href="https://github.com/Kowntaewook/CVE-2026-41651-analysis">GitHub report</a><a href="https://app.notion.com/p/3679ecccd0ca80a1a439dd34bd8e2bf6">Project page</a></div>
+              </div>
+            </li>
+            <li class="work-item">
+              <div class="work-content">
+                <h3>Linux Forensic Scenario Analysis</h3>
+                <p class="work-meta">Incident analysis · 2026</p>
+                <p class="work-desc">A UAC-based incident reconstruction of a Linux worker host: shared-account SSH access, passwordless sudo, an ld.so.preload rootkit, a deleted /dev/shm payload, and outbound SSH. The payload's role as a cryptominer remains an inference from memory strings.</p>
+                <div class="work-links"><a href="https://github.com/Kowntaewook/Linux-Forensic-Scenario">GitHub report</a><a href="https://app.notion.com/p/3679ecccd0ca8002911afec1009c726d">Project page</a></div>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <section class="recognition" aria-labelledby="recognition-title">
+          <h2 id="recognition-title">Recognition</h2>
+          <h3>Awards</h3>
+          <ul class="honors-list">
+            <li><span>Joint SW Meister High School Hackathon</span><span>Second place · 2026</span></li>
+            <li><span>Hyundai AutoEver White Hat Hacker Competition</span><span>Excellence Award, third place · 2026</span></li>
+            <li><span>ADSA+ EXPO AI &amp; Security Convergence Ideathon</span><span>Third place · 2026</span></li>
+            <li><span>Daegu–Gyeongbuk Cyberattack Defense Competition</span><span>Finals, fifth place &amp; Special Award · 2026</span></li>
+            <li><span>AI Data and Information Security Alliance</span><span>Chair's Award</span></li>
+            <li><span>4th Youth IT Competition · C Programming</span><span>Gold Medal · 2025</span></li>
+            <li><span>5th Youth IT Competition · Youth AI Data Analysis</span><span>Gold Medal · 2025</span></li>
+            <li><span>RCE CTF Defense Competition</span><span>Honorable Mention · 2025</span></li>
+          </ul>
+          <h3>CTF results</h3>
+          <ul class="ctf-list">
+            <li><span>Hackastra CTF Qualifier</span><span>10th · Finals qualified</span></li>
+            <li><span>Daegu–Gyeongbuk Cyberattack Defense Qualifier</span><span>8th</span></li>
+            <li><span>2026 Cyber Guardians CMX CTF Qualifier</span><span>13th · Finals qualified</span></li>
+            <li><span>Sieberrsec CTF 7.0</span><span>5th</span></li>
+            <li><span>DalCTF 2026</span><span>12th</span></li>
+            <li><span>Incognito 7.0</span><span>22nd</span></li>
+            <li><span>RIFFHACK: Black Market Break-In</span><span>28th</span></li>
+            <li><span>LYKNCTF</span><span>56th</span></li>
+            <li><span>boroCTF 2026</span><span>69th</span></li>
+            <li><span>UMDCTF 2026</span><span>166th</span></li>
+            <li><span>UTCTF 2026</span><span>294th</span></li>
+            <li><span>BSidesSF CTF 2026</span><span>296th</span></li>
+            <li><span>TAMUctf 2026</span><span>370th</span></li>
+          </ul>
+        </section>
+
+        <section class="reports" aria-labelledby="reports-title">
+          <h2 id="reports-title">Vulnerability reports</h2>
+          <p>Four HSPACE/FORGE reports were formally received by the security team. Their validity and severity assessments are still in progress.</p>
+          <ul class="report-list">
+            <li><span>HVE-2026-0038</span><span>Team invitation code exposure</span></li>
+            <li><span>HVE-2026-0040</span><span>Visitor public IP exposure</span></li>
+            <li><span>HVE-2026-0041</span><span>Missing server-side authorization check</span></li>
+            <li><span>HVE-2026-0042</span><span>JWT token type validation and authentication bypass</span></li>
+          </ul>
+          <p>I also reported production source map exposure through Bugcrowd VDP and the Flourish program. The Flourish report was triaged as P5 Informational.</p>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>Taewook Kwon</span>
+        <a href="https://myclassesmadebykwontaewook.notion.site/Forensics-Reverse-Engineer-3679ecccd0ca80efa804da61a8e77967">Notion portfolio</a>
+      </footer>
+    </div>
+  </body>
+</html>
