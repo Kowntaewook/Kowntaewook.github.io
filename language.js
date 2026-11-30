@@ -1,7 +1,7 @@
 const korean = {
   "Skip to content": "본문으로 건너뛰기",
   "Blog": "블로그",
-  "CV": "이력서",
+  "CV (EN)": "이력서 (KO)",
   "About": "소개",
   "I am a student at Gyeongbuk Software Meister High School.": "경북소프트웨어마이스터고등학교에 재학 중인 권태욱입니다.",
   "I build tools for digital investigations and study the traces left by software and security incidents. My work spans memory forensics, cross-source evidence analysis, and vulnerability research.": "디지털 수사를 돕는 도구를 만들고 소프트웨어와 보안 사고가 남긴 흔적을 분석합니다. 메모리 포렌식, 여러 출처의 증거 분석, 취약점 연구를 중심으로 작업합니다.",
@@ -83,6 +83,9 @@ function setLanguage(language) {
   });
   document.querySelector(".portrait-frame img").alt =
     language === "ko" ? "권태욱의 사진" : "Portrait of Taewook Kwon";
+  document.getElementById("cv-link").href = language === "ko"
+    ? "./assets/Taewook_Kwon_CV_KO.pdf"
+    : "./assets/Taewook_Kwon_CV.pdf";
   document.title = language === "ko"
     ? "권태욱 | 디지털 포렌식"
     : "Taewook Kwon | Digital Forensics";
