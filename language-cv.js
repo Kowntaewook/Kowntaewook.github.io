@@ -6,6 +6,9 @@ const korean = {
   "I am a student at Gyeongbuk Software Meister High School.": "경북소프트웨어마이스터고등학교에 재학 중인 권태욱입니다.",
   "I build tools for digital investigations and study the traces left by software and security incidents. My work spans memory forensics, cross-source evidence analysis, and vulnerability research.": "디지털 수사를 돕는 도구를 만들고 소프트웨어와 보안 사고가 남긴 흔적을 분석합니다. 메모리 포렌식, 여러 출처의 증거 분석, 취약점 연구를 중심으로 작업합니다.",
   "Selected work": "주요 프로젝트",
+  "Tesla LTE Packet Forensics": "테슬라 LTE 패킷 포렌식",
+  "Independent analysis · Network forensics · 2026": "개인 분석 · 네트워크 포렌식 · 2026",
+  "I analyzed public LTE data-plane and control-plane captures from a Tesla security study with TShark. The report traces the last visible vehicle-originated packet, 75 later inbound frames, a TCP stream with no recorded ACK for 95.474 seconds, and registration and detach events. The separate captures do not establish a causal link.": "TShark로 테슬라 LTE 보안 연구의 공개 데이터면·제어면 캡처를 분석했습니다. 마지막으로 관측된 차량 발신 패킷, 이후 차량으로 향한 75개 프레임, 한 TCP 연결의 95.474초 ACK 미관측, 등록·해제 절차를 추적했습니다. 수집 시각이 다른 두 캡처만으로 인과관계를 단정하지 않습니다.",
   "Individual project · Memory forensics": "개인 프로젝트 · 메모리 포렌식",
   "A Volatility 3 plugin for finding MCP and JSON-RPC message candidates in Windows and Linux memory images. It preserves the original bytes, process ID, virtual address, and hash so an analyst can verify each finding; a recovered message alone does not prove transmission.": "Windows와 Linux 메모리 이미지에서 MCP 및 JSON-RPC 메시지 후보를 찾는 Volatility 3 플러그인입니다. 원본 바이트, 프로세스 ID, 가상 주소와 해시를 보존해 결과를 검증할 수 있습니다. 메모리에서 발견된 메시지만으로 실제 전송을 단정하지 않습니다.",
   "GitHub & validation": "GitHub · 검증 자료",
@@ -84,8 +87,8 @@ function setLanguage(language) {
   document.querySelector(".portrait-frame img").alt =
     language === "ko" ? "권태욱의 사진" : "Portrait of Taewook Kwon";
   document.getElementById("cv-link").href = language === "ko"
-    ? "./assets/Taewook_Kwon_CV_KO.pdf"
-    : "./assets/Taewook_Kwon_CV_EN.pdf";
+    ? "./assets/Taewook_Kwon_CV_KO_2026-12.pdf"
+    : "./assets/Taewook_Kwon_CV_EN_2026-12.pdf";
   document.title = language === "ko"
     ? "권태욱 | 디지털 포렌식"
     : "Taewook Kwon | Digital Forensics";

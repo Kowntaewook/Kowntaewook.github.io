@@ -12,7 +12,7 @@
     <meta property="og:type" content="website" />
     <title>Taewook Kwon | Digital Forensics</title>
     <link rel="stylesheet" href="./styles.css" />
-    <script src="./language-cv.js" defer></script>
+    <script src="./language-tesla.js" defer></script>
   </head>
   <body id="top">
     <a class="skip-link" href="#content">Skip to content</a>
@@ -25,7 +25,7 @@
         <nav aria-label="Primary links">
           <a href="https://dfir.enn.kr" rel="noopener noreferrer">Blog</a>
           <a href="https://github.com/Kowntaewook" rel="noopener noreferrer">GitHub</a>
-          <a id="cv-link" href="./assets/Taewook_Kwon_CV_EN.pdf">CV (EN)</a>
+          <a id="cv-link" href="./assets/Taewook_Kwon_CV_EN_2026-12.pdf">CV (EN)</a>
           <button id="language-toggle" class="language-toggle" type="button" aria-label="Switch to Korean" aria-pressed="false"><span class="lang-en">EN</span><span aria-hidden="true">/</span><span class="lang-ko">KO</span></button>
         </nav>
       </header>
@@ -45,6 +45,14 @@
         <section class="work" id="work" aria-labelledby="work-title">
           <h2 id="work-title">Selected work</h2>
           <ul class="work-list">
+            <li class="work-item">
+              <div class="work-content">
+                <h3>Tesla LTE Packet Forensics</h3>
+                <p class="work-meta">Independent analysis · Network forensics · 2026</p>
+                <p class="work-desc">I analyzed public LTE data-plane and control-plane captures from a Tesla security study with TShark. The report traces the last visible vehicle-originated packet, 75 later inbound frames, a TCP stream with no recorded ACK for 95.474 seconds, and registration and detach events. The separate captures do not establish a causal link.</p>
+                <div class="work-links"><a href="https://github.com/Kowntaewook/tesla-lte-forensics">GitHub report</a></div>
+              </div>
+            </li>
             <li class="work-item">
               <div class="work-content">
                 <h3>MCPTrace</h3>
