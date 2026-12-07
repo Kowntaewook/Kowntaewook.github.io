@@ -49,7 +49,7 @@
               <div class="work-content">
                 <h3>Post-Quantum DNSSEC Validation Path Analysis</h3>
                 <p class="work-meta">Security research · DNSSEC validation · 2026</p>
-                <p class="work-desc">An evidence-first CLI for ML-DSA-44 DNSSEC validation. In a PowerDNS Recursor 5.5 RC1 run, valid PQ returned NOERROR + AD and invalid PQ returned SERVFAIL; all 10 sampled root-to-test-zone chain links passed independent verification. Downgrade and upgrade controls paired accepted responses with valid algorithm 13 and 18 signatures, respectively. Packet and log joins tied Bogus verdicts to client SERVFAIL, while cache counters showed repeat responses without new upstream queries or DNSSEC validation.</p>
+                <p class="work-desc">Built an evidence-first CLI to examine ML-DSA-44 DNSSEC validation. In public-zone tests, PowerDNS Recursor 5.5 RC1 returned NOERROR + AD for a valid PQ signature and SERVFAIL for an invalid one; 10 sampled root-to-test-zone chain links passed independent verification. A direct iterative run without a recursive forwarder produced 19 new upstream queries and one DNSSEC validation after a target-subtree cache wipe. In a separate local mixed-signature lab, all three cases with at least one valid signature returned NOERROR + AD, while both double-failure cases returned SERVFAIL. Packet captures, logs, and independent signature checks support these observations.</p>
                 <div class="work-links"><a href="https://github.com/Kowntaewook/Post-Quantum-DNSSEC-Validation-Path-Analysis">GitHub report</a></div>
               </div>
             </li>
