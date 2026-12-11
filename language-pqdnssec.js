@@ -10,6 +10,7 @@ const korean = {
   "AI purple-team exercises · Docker and Caldera · 2026": "AI 퍼플팀 훈련 · Docker·Caldera · 2026",
   "An AI purple-team workbench that runs approved Red action profiles in a disposable Docker lab or an operator-selected Caldera agent. Blue investigates evidence-linked telemetry and alerts; Purple records findings, improvement decisions, and action-by-action retests.": "승인된 Red 행동 프로필을 격리된 Docker 랩 또는 운영자가 선택한 Caldera 에이전트에서 실행하는 AI 퍼플팀 도구입니다. Blue는 행동 증거와 연결된 텔레메트리·알림을 조사하고, Purple은 findings와 개선 결정, 행동별 재시험을 기록합니다.",
   "Project write-up": "프로젝트 소개 글",
+  "Exercise evidence": "훈련 증거",
   "Validation results": "검증 결과",
   "Post-Quantum DNSSEC Validation Path Analysis": "양자내성 DNSSEC 검증 경로 분석",
   "Security research · DNSSEC validation · 2026": "보안 연구 · DNSSEC 검증 · 2026",
