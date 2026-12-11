@@ -97,8 +97,8 @@ function setLanguage(language) {
   document.querySelector(".portrait-frame img").alt =
     language === "ko" ? "권태욱의 사진" : "Portrait of Taewook Kwon";
   document.getElementById("cv-link").href = language === "ko"
-    ? "./assets/Taewook_Kwon_CV_KO_2026-12-07.pdf"
-    : "./assets/Taewook_Kwon_CV_EN_2026-12-07.pdf";
+    ? "./assets/Taewook_Kwon_CV_KO_2026-12-11.pdf"
+    : "./assets/Taewook_Kwon_CV_EN_2026-12-11.pdf";
   document.title = language === "ko"
     ? "권태욱 | 디지털 포렌식"
     : "Taewook Kwon | Digital Forensics";
