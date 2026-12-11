@@ -53,8 +53,7 @@ const korean = {
   report40: "방문자 공인 IP 정보 노출",
   report41: "서버 측 기능 권한 검증 누락",
   report42: "JWT 토큰 타입 검증 미흡에 따른 인증 우회",
-  reportsOutro: "Bugcrowd VDP와 Flourish 프로그램에도 프로덕션 소스맵 노출을 제보했습니다. Flourish 제보는 P5 Informational로 분류되었습니다.",
-  notionPortfolio: "노션 포트폴리오"
+  reportsOutro: "Bugcrowd VDP와 Flourish 프로그램에도 프로덕션 소스맵 노출을 제보했습니다. Flourish 제보는 P5 Informational로 분류되었습니다."
 };
 
 const toggle = document.getElementById("language-toggle");
