@@ -47,6 +47,14 @@
           <ul class="work-list">
             <li class="work-item">
               <div class="work-content">
+                <h3>VioletLoop</h3>
+                <p class="work-meta">Purple-team research · Local simulation · 2026</p>
+                <p class="work-desc">A local workbench for synthetic purple-team exercises. Separate Red and Blue agents act in fictional scenarios while an independent judge records detections, misses, false positives, and missing telemetry. An event graph links decisions to evidence; fixed-input retests show how Blue's decisions change. In one 10-case synthetic evaluation, the tested local Ollama Blue model detected 37 of 38 testable turns versus 20 of 38 for the deterministic baseline, with 6 versus 0 false positives. VioletLoop does not connect to live targets or a SIEM.</p>
+                <div class="work-links"><a href="https://github.com/Kowntaewook/VioletLoop">GitHub &amp; documentation</a><a href="https://github.com/Kowntaewook/VioletLoop/blob/main/docs/VALIDATION.md">Validation results</a></div>
+              </div>
+            </li>
+            <li class="work-item">
+              <div class="work-content">
                 <h3>Post-Quantum DNSSEC Validation Path Analysis</h3>
                 <p class="work-meta">Security research · DNSSEC validation · 2026</p>
                 <p class="work-desc">Built an evidence-first CLI to examine ML-DSA-44 DNSSEC validation. In public-zone tests, PowerDNS Recursor 5.5 RC1 returned NOERROR + AD for a valid PQ signature and SERVFAIL for an invalid one; 10 sampled root-to-test-zone chain links passed independent verification. A direct iterative run without a recursive forwarder produced 19 new upstream queries and one DNSSEC validation after a target-subtree cache wipe. In a separate local mixed-signature lab, all three cases with at least one valid signature returned NOERROR + AD, while both double-failure cases returned SERVFAIL. Packet captures, logs, and independent signature checks support these observations.</p>
