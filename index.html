@@ -1,181 +1,140 @@
 <!doctype html>
-<html lang="en" data-type="service" data-radius="sharp" data-motion="subtle">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="page-type" content="service" />
-    <meta name="site-kind" content="other" />
-    <meta name="theme-color" content="#0b0c0d" />
-    <meta name="description" content="Taewook Kwon's work in digital forensics, reverse engineering, and security automation." />
-    <meta property="og:title" content="Taewook Kwon | Digital Forensics" />
-    <meta property="og:description" content="Selected projects in digital forensics, reverse engineering, and security automation." />
-    <meta property="og:type" content="website" />
-    <title>Taewook Kwon | Digital Forensics</title>
-    <link rel="stylesheet" href="./styles.css" />
-    <script src="./language-pqdnssec.js?v=2026-12-11-violetloop-i18n-2" defer></script>
-  </head>
-  <body id="top">
-    <a class="skip-link" href="#content">Skip to content</a>
-    <div class="page-shell">
-      <header class="site-header">
-        <div class="identity">
-          <h1>Taewook Kwon</h1>
-          <span lang="ko">권태욱</span>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#080a0d" />
+  <meta name="description" content="Taewook Kwon — digital forensics, evidence-led security research, and selected projects." />
+  <meta property="og:title" content="Taewook Kwon | Digital Forensics" />
+  <meta property="og:description" content="Four selected projects and research notes in digital forensics and security." />
+  <meta property="og:type" content="website" />
+  <title>Taewook Kwon | Digital Forensics</title>
+  <link rel="stylesheet" href="./styles.css?v=2026-12-11-focus" />
+  <script src="./language-pqdnssec.js?v=2026-12-11-focus" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#content" data-i18n="skip">Skip to content</a>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="identity" href="#top" aria-label="Taewook Kwon, back to top"><strong>Taewook Kwon</strong><span lang="ko">권태욱</span></a>
+      <nav aria-label="Primary links">
+        <a href="#work" data-i18n="navWork">Work</a>
+        <a href="https://dfir.enn.kr" data-i18n="navBlog">Blog</a>
+        <a href="https://github.com/Kowntaewook">GitHub</a>
+        <a id="cv-link" href="./assets/Taewook_Kwon_CV_EN_2026-12-11.pdf" data-i18n="navCv">CV (EN)</a>
+        <button id="language-toggle" class="language-toggle" type="button" aria-label="Switch to Korean" aria-pressed="false"><span class="lang-en">EN</span><span aria-hidden="true">/</span><span class="lang-ko">KO</span></button>
+      </nav>
+    </header>
+
+    <main id="content">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">Digital forensics · Security research</p>
+          <h1 id="hero-title" data-i18n="heroTitle">From a trace to a defensible finding.</h1>
+          <p class="hero-lede" data-i18n="heroLede">I am Taewook Kwon, a student at Gyeongbuk Software Meister High School. I build investigation tools and test what the evidence can actually support.</p>
+          <a class="text-link" href="#work" data-i18n="heroLink">Explore selected work <span aria-hidden="true">↗</span></a>
         </div>
-        <nav aria-label="Primary links">
-          <a href="https://dfir.enn.kr" rel="noopener noreferrer">Blog</a>
-          <a href="https://github.com/Kowntaewook" rel="noopener noreferrer">GitHub</a>
-          <a id="cv-link" href="./assets/Taewook_Kwon_CV_EN_2026-12-11.pdf">CV (EN)</a>
-          <button id="language-toggle" class="language-toggle" type="button" aria-label="Switch to Korean" aria-pressed="false"><span class="lang-en">EN</span><span aria-hidden="true">/</span><span class="lang-ko">KO</span></button>
-        </nav>
-      </header>
+        <figure class="portrait-frame"><img src="./assets/portrait.jpg" width="256" height="316" alt="Portrait of Taewook Kwon" fetchpriority="high" /></figure>
+      </section>
 
-      <main id="content">
-        <section class="about" aria-labelledby="about-title">
-          <div class="about-copy">
-            <h2 id="about-title">About</h2>
-            <p>I am a student at Gyeongbuk Software Meister High School.</p>
-            <p>I build tools for digital investigations and study the traces left by software and security incidents. My work spans memory forensics, cross-source evidence analysis, and vulnerability research.</p>
-          </div>
-          <div class="portrait-frame">
-            <img src="./assets/portrait.jpg" width="256" height="316" alt="Portrait of Taewook Kwon" fetchpriority="high" />
-          </div>
-        </section>
+      <section class="featured" id="work" aria-labelledby="work-title">
+        <div class="section-heading"><p class="eyebrow">01 / 04</p><div><h2 id="work-title" data-i18n="featuredTitle">Selected projects</h2><p data-i18n="featuredIntro">Four projects, each told through the question, the evidence, and the judgment it led to.</p></div></div>
 
-        <section class="work" id="work" aria-labelledby="work-title">
-          <h2 id="work-title">Selected work</h2>
-          <ul class="work-list">
-            <li class="work-item">
-              <div class="work-content">
-                <h3>VioletLoop</h3>
-                <p class="work-meta">AI purple-team exercises · Docker and Caldera · 2026</p>
-                <p class="work-desc">An AI purple-team workbench that runs approved Red action profiles in a disposable Docker lab or an operator-selected Caldera agent. Blue investigates evidence-linked telemetry and alerts; Purple records findings, improvement decisions, and action-by-action retests.</p>
-                <div class="work-links"><a href="https://github.com/Kowntaewook/VioletLoop">GitHub &amp; documentation</a><a href="https://github.com/Kowntaewook/VioletLoop/tree/main/docs/images">Exercise evidence</a><a href="https://kwontaewook.tistory.com/172">Project write-up</a></div>
-              </div>
-            </li>
-            <li class="work-item">
-              <div class="work-content">
-                <h3>Post-Quantum DNSSEC Validation Path Analysis</h3>
-                <p class="work-meta">Security research · DNSSEC validation · 2026</p>
-                <p class="work-desc">Built an evidence-first CLI to examine ML-DSA-44 DNSSEC validation. In public-zone tests, PowerDNS Recursor 5.5 RC1 returned NOERROR + AD for a valid PQ signature and SERVFAIL for an invalid one; 10 sampled root-to-test-zone chain links passed independent verification. A direct iterative run without a recursive forwarder produced 19 new upstream queries and one DNSSEC validation after a target-subtree cache wipe. In a separate local mixed-signature lab, all three cases with at least one valid signature returned NOERROR + AD, while both double-failure cases returned SERVFAIL. Packet captures, logs, and independent signature checks support these observations.</p>
-                <div class="work-links"><a href="https://github.com/Kowntaewook/Post-Quantum-DNSSEC-Validation-Path-Analysis">GitHub report</a></div>
-              </div>
-            </li>
-            <li class="work-item">
-              <div class="work-content">
-                <h3>OSINT Pinboard</h3>
-                <p class="work-meta">Individual project · OSINT investigations · 2026</p>
-                <p class="work-desc">A local investigation workspace that connects photos with public-source clues by case. It extracts EXIF and OCR data, collects place and profile candidates, and supports optional image geolocation comparisons. The web UI, CLI, and REST API preserve sources, evidence, and review decisions for each finding.</p>
-                <div class="work-links"><a href="https://github.com/Kowntaewook/OSINT_PINBOARD">GitHub &amp; documentation</a></div>
-              </div>
-            </li>
-            <li class="work-item">
-              <div class="work-content">
-                <h3>Tesla LTE Packet Forensics</h3>
-                <p class="work-meta">Independent analysis · Network forensics · 2026</p>
-                <p class="work-desc">I analyzed public LTE data-plane and control-plane captures from a Tesla security study with TShark. The report traces the last visible vehicle-originated packet, 75 later inbound frames, a TCP stream with no recorded ACK for 95.474 seconds, and registration and detach events.</p>
-                <div class="work-links"><a href="https://github.com/Kowntaewook/tesla-lte-forensics">GitHub report</a></div>
-              </div>
-            </li>
-            <li class="work-item">
-              <div class="work-content">
-                <h3>MCPTrace</h3>
-                <p class="work-meta">Team project · Memory forensics</p>
-                <p class="work-desc">A Volatility 3 plugin for finding MCP and JSON-RPC message candidates in Windows and Linux memory images. It preserves the original bytes, process ID, virtual address, and hash so an analyst can verify each finding; a recovered message alone does not prove transmission.</p>
-                <div class="work-links"><a href="https://github.com/Kowntaewook/MCPTrace">GitHub &amp; validation</a><a href="https://app.notion.com/p/4149ecccd0ca8028b54acf4436a38714">Project page</a></div>
-              </div>
-            </li>
-            <li class="work-item">
-              <div class="work-content">
-                <h3>TorSessionTrace</h3>
-                <p class="work-meta">Individual project · Browser memory research</p>
-                <p class="work-desc">A Volatility 3 plugin that extracts URL and v3 .onion strings from selected processes in Windows and Linux RAM images. Controlled browser captures show why a string in memory must not be treated as proof that a page was visited.</p>
-                <div class="work-links"><a href="https://github.com/Kowntaewook/TorsessionTrace">GitHub &amp; research results</a></div>
-              </div>
-            </li>
-            <li class="work-item">
-              <div class="work-content">
-                <h3>IWANTGOHOME</h3>
-                <p class="work-meta">Individual project · Security automation</p>
-                <p class="work-desc">A security research framework for organizing candidate findings, scoped local validation, release monitoring, and disclosure reports. Programs and observation sessions require explicit approval; its Scout stage ranks proposals from existing evidence without sending external requests.</p>
-                <div class="work-links"><a href="https://github.com/Kowntaewook/IWANTGOHOME">GitHub &amp; documentation</a><a href="https://app.notion.com/p/3f79ecccd0ca8026a4d6f610e1bb200c">Project page</a></div>
-              </div>
-            </li>
-            <li class="work-item">
-              <div class="work-content">
-                <h3>APEX</h3>
-                <p class="work-meta">Team project · Digital forensics</p>
-                <p class="work-desc">An integrated workspace for evidence registration, file system and Windows artifact analysis, search, timelines, reporting, and integrity management. I designed the overall architecture and developed the core analysis engine.</p>
-                <div class="work-links"><a href="https://app.notion.com/p/3f79ecccd0ca80f7a38afb35583ff9b0">Project page</a></div>
-              </div>
-            </li>
-            <li class="work-item">
-              <div class="work-content">
-                <h3>Pack2TheRoot Analysis</h3>
-                <p class="work-meta">Vulnerability analysis · 2026</p>
-                <p class="work-desc">An analysis of PackageKit's Pack2TheRoot local privilege escalation. I traced the transaction flag and authorization race through the vulnerable and patched code, reproduced the issue in a lab, and documented indicators and mitigations.</p>
-                <div class="work-links"><a href="https://github.com/Kowntaewook/CVE-2026-41651-analysis">GitHub report</a><a href="https://app.notion.com/p/3679ecccd0ca80a1a439dd34bd8e2bf6">Project page</a></div>
-              </div>
-            </li>
-            <li class="work-item">
-              <div class="work-content">
-                <h3>Linux Forensic Scenario Analysis</h3>
-                <p class="work-meta">Incident analysis · 2026</p>
-                <p class="work-desc">A UAC-based incident reconstruction of a Linux worker host: shared-account SSH access, passwordless sudo, an ld.so.preload rootkit, a deleted /dev/shm payload, and outbound SSH. The payload's role as a cryptominer remains an inference from memory strings.</p>
-                <div class="work-links"><a href="https://github.com/Kowntaewook/Linux-Forensic-Scenario">GitHub report</a><a href="https://app.notion.com/p/3679ecccd0ca8002911afec1009c726d">Project page</a></div>
-              </div>
-            </li>
-          </ul>
-        </section>
+        <article class="case-study" aria-labelledby="violet-title">
+          <div class="case-head"><span class="case-index">01</span><div><p class="case-tag" data-i18n="violetTag">Individual project · Purple team</p><h3 id="violet-title">VioletLoop</h3><p class="case-summary" data-i18n="violetSummary">A workbench for approved Red, Blue, and Purple team exercises using observed telemetry.</p></div><a class="case-arrow" href="https://github.com/Kowntaewook/VioletLoop" aria-label="VioletLoop on GitHub">↗</a></div>
+          <dl class="case-grid">
+            <div><dt data-i18n="why">Why</dt><dd data-i18n="violetWhy">I started VioletLoop to gain hands-on offensive experience in a controlled setting and understand how defenders interpret the traces an action leaves.</dd></div>
+            <div><dt data-i18n="evidence">Evidence</dt><dd data-i18n="violetEvidence">An approved behavior runs in an isolated Docker lab or through a selected Caldera agent. VioletLoop collects actual Docker output or Elastic/Splunk events and alerts, then records the Red action and Blue investigation separately.</dd></div>
+            <div><dt data-i18n="judgment">Judgment</dt><dd data-i18n="violetJudgment">I link a Caldera event to an action only when its run and action markers, agent host, and successful ability record agree. Blue sees the events without Red's hidden markers; Purple compares both views.</dd></div>
+            <div><dt data-i18n="outcome">Outcome & lesson</dt><dd data-i18n="violetOutcome">The exercise produces an evidence graph and an action-by-action retest after an approved detection change. Offensive execution is useful only when the resulting defensive claim can be traced back to observed events.</dd></div>
+          </dl>
+          <div class="case-links"><a href="https://github.com/Kowntaewook/VioletLoop" data-i18n="repoLink">Repository & documentation</a><a href="https://kwontaewook.tistory.com/172" data-i18n="writeupLink">Project write-up</a></div>
+        </article>
 
-        <section class="recognition" aria-labelledby="recognition-title">
-          <h2 id="recognition-title">Recognition</h2>
-          <h3>Awards</h3>
+        <article class="case-study" aria-labelledby="dns-title">
+          <div class="case-head"><span class="case-index">02</span><div><p class="case-tag" data-i18n="dnsTag">Individual research · DNSSEC</p><h3 id="dns-title">Post-Quantum DNSSEC Validation Path Analysis</h3><p class="case-summary" data-i18n="dnsSummary">Testing what a validating resolver does with ML-DSA-44 signatures.</p></div><a class="case-arrow" href="https://github.com/Kowntaewook/Post-Quantum-DNSSEC-Validation-Path-Analysis" aria-label="Post-Quantum DNSSEC project on GitHub">↗</a></div>
+          <dl class="case-grid">
+            <div><dt data-i18n="why">Why</dt><dd data-i18n="dnsWhy">A resolver's AD bit alone does not explain how a post-quantum signature was handled. I wanted a record of the wire response, resolver behavior, and an independent check of the signed data.</dd></div>
+            <div><dt data-i18n="evidence">Evidence</dt><dd data-i18n="dnsEvidence">In the archived PowerDNS Recursor 5.5 RC1 run, valid ML-DSA-44 returned NOERROR + AD and invalid ML-DSA-44 returned SERVFAIL. Ten sampled links from the root to the test zone passed independent verification; packet captures, logs, and file hashes are archived.</dd></div>
+            <div><dt data-i18n="judgment">Judgment</dt><dd data-i18n="dnsJudgment">I matched client packets to Recursor logs and checked signatures separately. In a controlled mixed-signature lab, one valid signature was enough for acceptance; both invalid signatures were rejected. This is consistent with DNSSEC's any-valid-path rule.</dd></div>
+            <div><dt data-i18n="outcome">Outcome & lesson</dt><dd data-i18n="dnsOutcome">This Recursor version validated and rejected ML-DSA-44 signatures in the tested cases. The classical links above the test zone mean the result does not establish an end-to-end post-quantum chain or reveal the resolver's exact internal choice.</dd></div>
+          </dl>
+          <div class="case-links"><a href="https://github.com/Kowntaewook/Post-Quantum-DNSSEC-Validation-Path-Analysis" data-i18n="repoEvidenceLink">Repository & evidence</a><a href="https://github.com/Kowntaewook/Post-Quantum-DNSSEC-Validation-Path-Analysis/tree/main/measurements/2026-12-07-recursor-run-47736295446" data-i18n="archivedRunLink">Archived Recursor run</a></div>
+        </article>
+
+        <article class="case-study" aria-labelledby="mcp-title">
+          <div class="case-head"><span class="case-index">03</span><div><p class="case-tag" data-i18n="mcpTag">Team project · Memory forensics</p><h3 id="mcp-title">MCPTrace</h3><p class="case-summary" data-i18n="mcpSummary">Recovering reviewable MCP/JSON-RPC candidates from Windows and Linux memory.</p></div><a class="case-arrow" href="https://github.com/Kowntaewook/MCPTrace" aria-label="MCPTrace on GitHub">↗</a></div>
+          <dl class="case-grid">
+            <div><dt data-i18n="why">Why</dt><dd data-i18n="mcpWhy">An AI tool call may leave a message in process memory when ordinary logs are unavailable. Our team built a Volatility 3 plugin to preserve those bytes with enough context to audit the finding.</dd></div>
+            <div><dt data-i18n="evidence">Evidence</dt><dd data-i18n="mcpEvidence">Three fresh Windows RAM captures included known SDK traffic and deliberately unsent MCP-shaped objects. All 1,339 exported records were checked against process memory at their reported addresses, including their lengths and SHA-256 hashes.</dd></div>
+            <div><dt data-i18n="judgment">Judgment</dt><dd data-i18n="mcpJudgment">The unsent controls were also recovered. We therefore report a memory artifact as a candidate, keep ambiguous protocol signals visible, and avoid inferring transmission or tool execution from the recovered object alone.</dd></div>
+            <div><dt data-i18n="outcome">Outcome & lesson</dt><dd data-i18n="mcpOutcome">The plugin exports reproducible evidence and scan limits for review. The benchmark measures a small controlled fixture, so it is not a general detection rate. I designed the extraction feature and validated it on real RAM images.</dd></div>
+          </dl>
+          <div class="case-links"><a href="https://github.com/Kowntaewook/MCPTrace" data-i18n="repoLink">Repository & documentation</a><a href="https://github.com/Kowntaewook/MCPTrace/blob/main/docs/windows-memory-benchmark.md" data-i18n="benchmarkLink">Memory benchmark</a></div>
+        </article>
+
+        <article class="case-study" aria-labelledby="apex-title">
+          <div class="case-head"><span class="case-index">04</span><div><p class="case-tag" data-i18n="apexTag">Team project · Forensic platform</p><h3 id="apex-title">APEX</h3><p class="case-summary" data-i18n="apexSummary">A local desktop workflow from evidence registration to a reviewed report.</p></div><a class="case-arrow" href="https://github.com/APEX-digital-forensic-tool/APEX_Digital_Forensic_Tool" aria-label="APEX on GitHub">↗</a></div>
+          <dl class="case-grid">
+            <div><dt data-i18n="why">Why</dt><dd data-i18n="apexWhy">I wanted an investigation workflow where evidence registration, analysis, search, timelines, and reporting remain connected in one Korean-friendly desktop application.</dd></div>
+            <div><dt data-i18n="evidence">Evidence</dt><dd data-i18n="apexEvidence">The team released a v0.2.2 preview for Windows x64 and both Mac architectures. Release records include build provenance, checksums, app startup checks, and an end-to-end review of the UI and analysis engine.</dd></div>
+            <div><dt data-i18n="judgment">Judgment</dt><dd data-i18n="apexJudgment">I designed the overall architecture and built the core analysis engine around source locators, immutable context snapshots, integrity checks, and explicit report review. Extracted candidates stay separate from analyst-approved findings.</dd></div>
+            <div><dt data-i18n="outcome">Outcome & lesson</dt><dd data-i18n="apexOutcome">The preview supports a connected case workflow and documents what was tested in each release. A useful forensic interface has to preserve the path from a displayed result back to its source evidence.</dd></div>
+          </dl>
+          <div class="case-links"><a href="https://github.com/APEX-digital-forensic-tool/APEX_Digital_Forensic_Tool" data-i18n="repoLink">Repository & documentation</a><a href="https://github.com/APEX-digital-forensic-tool/APEX_Digital_Forensic_Tool/releases/tag/v0.2.2" data-i18n="releaseLink">Preview release</a></div>
+        </article>
+      </section>
+
+      <section class="more-work" aria-labelledby="more-title">
+        <div class="section-heading"><p class="eyebrow" data-i18n="moreIndex">Further work</p><div><h2 id="more-title" data-i18n="moreTitle">Other projects & research</h2><p data-i18n="moreIntro">Smaller studies, tools, and incident analyses. The linked records hold the methods and limitations.</p></div></div>
+        <ul class="project-list">
+          <li><div><a href="https://github.com/Kowntaewook/tesla-lte-forensics">Tesla LTE Packet Forensics <span aria-hidden="true">↗</span></a><p data-i18n="teslaBrief">Reanalysed a WOOT 2026 paper's public captures: 75 inbound frames after the last visible vehicle packet and a 95.474-second ACK gap in one TCP stream.</p><small><a href="https://www.usenix.org/conference/woot26/presentation/bitsikas" data-i18n="sourcePaper">Source paper</a> · <a href="https://zenodo.org/records/19699793" data-i18n="sourceData">Public dataset</a></small></div><span class="list-type" data-i18n="paperStudy">Paper-based study</span></li>
+          <li><div><a href="https://github.com/Kowntaewook/OSINT_PINBOARD">OSINT Pinboard <span aria-hidden="true">↗</span></a><p data-i18n="osintBrief">Compared research models GeoCLIP and PLONK on fixed public photo sets; their differing results keep location predictions as unreviewed leads.</p><small><a href="https://github.com/Kowntaewook/OSINT_PINBOARD/blob/main/docs/public-photo-v2-report.md" data-i18n="modelEvaluation">Model evaluation</a> · <a href="https://arxiv.org/abs/2309.16020" data-i18n="geoclipPaper">GeoCLIP paper</a> · <a href="https://arxiv.org/abs/2412.06781" data-i18n="plonkPaper">PLONK paper</a></small></div><span class="list-type" data-i18n="modelStudy">Model evaluation</span></li>
+          <li><div><a href="https://github.com/Kowntaewook/TorsessionTrace">TorSessionTrace <span aria-hidden="true">↗</span></a><p data-i18n="torBrief">Controlled RAM captures showed that a URL or .onion string can remain in browser memory without a visit to that address.</p></div><span class="list-type" data-i18n="memoryResearch">Memory research</span></li>
+          <li><div><a href="https://github.com/Kowntaewook/IWANTGOHOME">IWANTGOHOME <span aria-hidden="true">↗</span></a><p data-i18n="iwantBrief">A local workspace for scoped security research, candidate findings, and disclosure records.</p></div><span class="list-type" data-i18n="securityTool">Security tool</span></li>
+          <li><div><a href="https://github.com/Kowntaewook/CVE-2026-41651-analysis">Pack2TheRoot Analysis <span aria-hidden="true">↗</span></a><p data-i18n="packBrief">Code and lab analysis of a PackageKit privilege-escalation issue, with indicators and mitigations.</p></div><span class="list-type" data-i18n="vulnAnalysis">Vulnerability analysis</span></li>
+          <li><div><a href="https://github.com/Kowntaewook/Linux-Forensic-Scenario">Linux Forensic Scenario Analysis <span aria-hidden="true">↗</span></a><p data-i18n="linuxBrief">Reconstructed access, privilege changes, persistence, and outbound activity from a Linux host's collected artifacts.</p></div><span class="list-type" data-i18n="incidentStudy">Incident study</span></li>
+          <li class="research-note"><div><span class="project-name" data-i18n="jitTitle">Browser JIT memory baseline</span><p data-i18n="jitBrief">Ongoing Windows memory study comparing Edge/V8 and Firefox/SpiderMonkey captures. Firefox candidates recur, but the non-JIT control is still missing; no JIT-specific conclusion yet.</p></div><span class="list-type" data-i18n="inProgress">In progress</span></li>
+        </ul>
+      </section>
+
+      <section class="recognition" aria-labelledby="recognition-title">
+        <div class="section-heading"><p class="eyebrow" data-i18n="recognitionIndex">Beyond the projects</p><div><h2 id="recognition-title" data-i18n="recognitionTitle">Recognition</h2><p data-i18n="recognitionIntro">Awards and competition results are collected here; the CV has the full record.</p></div></div>
+        <details><summary data-i18n="viewRecognition">View awards and CTF results</summary>
+          <h3 data-i18n="awards">Awards</h3>
           <ul class="honors-list">
-            <li><span>Joint SW Meister High School Hackathon</span><span>Second place · 2026</span></li>
-            <li><span>Hyundai AutoEver White Hat Hacker Competition</span><span>Excellence Award, third place · 2026</span></li>
-            <li><span>ADSA+ EXPO AI &amp; Security Convergence Ideathon</span><span>Third place · 2026</span></li>
-            <li><span>Daegu–Gyeongbuk Cyberattack Defense Competition</span><span>Finals, fifth place &amp; Special Award · 2026</span></li>
-            <li><span>AI Data and Information Security Alliance</span><span>Chair's Award</span></li>
-            <li><span>4th Youth IT Competition · C Programming</span><span>Gold Medal · 2025</span></li>
-            <li><span>5th Youth IT Competition · Youth AI Data Analysis</span><span>Gold Medal · 2025</span></li>
-            <li><span>RCE CTF Defense Competition</span><span>Honorable Mention · 2025</span></li>
+            <li><span data-i18n="a1">Joint SW Meister High School Hackathon</span><span data-i18n="a1r">Second place · 2026</span></li>
+            <li><span data-i18n="a2">Hyundai AutoEver White Hat Hacker Competition</span><span data-i18n="a2r">Excellence Award, third place · 2026</span></li>
+            <li><span data-i18n="a3">ADSA+ EXPO AI &amp; Security Convergence Ideathon</span><span data-i18n="a3r">Third place · 2026</span></li>
+            <li><span data-i18n="a4">Daegu–Gyeongbuk Cyberattack Defense Competition</span><span data-i18n="a4r">Finals, fifth place &amp; Special Award · 2026</span></li>
+            <li><span data-i18n="a5">AI Data and Information Security Alliance</span><span data-i18n="a5r">Chair's Award</span></li>
+            <li><span data-i18n="a6">4th Youth IT Competition · C Programming</span><span data-i18n="a6r">Gold Medal · 2025</span></li>
+            <li><span data-i18n="a7">5th Youth IT Competition · Youth AI Data Analysis</span><span data-i18n="a6r">Gold Medal · 2025</span></li>
+            <li><span data-i18n="a8">RCE CTF Defense Competition</span><span data-i18n="a8r">Honorable Mention · 2025</span></li>
           </ul>
-          <h3>CTF results</h3>
+          <h3 data-i18n="ctf">CTF results</h3>
           <ul class="ctf-list">
-            <li><span>Hackastra CTF Qualifier</span><span>10th · Finals qualified</span></li>
-            <li><span>Daegu–Gyeongbuk Cyberattack Defense Qualifier</span><span>8th</span></li>
-            <li><span>2026 Cyber Guardians CMX CTF Qualifier</span><span>13th · Finals qualified</span></li>
-            <li><span>Sieberrsec CTF 7.0</span><span>5th</span></li>
-            <li><span>DalCTF 2026</span><span>12th</span></li>
-            <li><span>Incognito 7.0</span><span>22nd</span></li>
-            <li><span>RIFFHACK: Black Market Break-In</span><span>28th</span></li>
-            <li><span>LYKNCTF</span><span>56th</span></li>
-            <li><span>boroCTF 2026</span><span>69th</span></li>
-            <li><span>UMDCTF 2026</span><span>166th</span></li>
-            <li><span>UTCTF 2026</span><span>294th</span></li>
-            <li><span>BSidesSF CTF 2026</span><span>296th</span></li>
-            <li><span>TAMUctf 2026</span><span>370th</span></li>
+            <li><span data-i18n="c1">Hackastra CTF Qualifier</span><span data-i18n="c1r">10th · Finals qualified</span></li>
+            <li><span data-i18n="c2">Daegu–Gyeongbuk Cyberattack Defense Qualifier</span><span data-i18n="c2r">8th</span></li>
+            <li><span data-i18n="c3">2026 Cyber Guardians CMX CTF Qualifier</span><span data-i18n="c3r">13th · Finals qualified</span></li>
+            <li><span>Sieberrsec CTF 7.0</span><span data-i18n="c4r">5th</span></li>
+            <li><span>DalCTF 2026</span><span data-i18n="c5r">12th</span></li>
+            <li><span>Incognito 7.0</span><span data-i18n="c6r">22nd</span></li>
+            <li><span>RIFFHACK: Black Market Break-In</span><span data-i18n="c7r">28th</span></li>
+            <li><span>LYKNCTF</span><span data-i18n="c8r">56th</span></li>
+            <li><span>boroCTF 2026</span><span data-i18n="c9r">69th</span></li>
+            <li><span>UMDCTF 2026</span><span data-i18n="c10r">166th</span></li>
+            <li><span>UTCTF 2026</span><span data-i18n="c11r">294th</span></li>
+            <li><span>BSidesSF CTF 2026</span><span data-i18n="c12r">296th</span></li>
+            <li><span>TAMUctf 2026</span><span data-i18n="c13r">370th</span></li>
           </ul>
-        </section>
+        </details>
+      </section>
 
-        <section class="reports" aria-labelledby="reports-title">
-          <h2 id="reports-title">Vulnerability reports</h2>
-          <p>Four HSPACE/FORGE reports were formally received by the security team. Their validity and severity assessments are still in progress.</p>
-          <ul class="report-list">
-            <li><span>HVE-2026-0038</span><span>Team invitation code exposure</span></li>
-            <li><span>HVE-2026-0040</span><span>Visitor public IP exposure</span></li>
-            <li><span>HVE-2026-0041</span><span>Missing server-side authorization check</span></li>
-            <li><span>HVE-2026-0042</span><span>JWT token type validation and authentication bypass</span></li>
-          </ul>
-          <p>I also reported production source map exposure through Bugcrowd VDP and the Flourish program. The Flourish report was triaged as P5 Informational.</p>
-        </section>
-      </main>
+      <aside class="disclosure" aria-label="Disclosure practice"><span class="eyebrow" data-i18n="disclosureLabel">Disclosure practice</span><p data-i18n="disclosureText">I document scope and evidence for coordinated vulnerability reports. Details remain off this page while reviews are ongoing.</p></aside>
+    </main>
 
-      <footer class="site-footer">
-        <span>Taewook Kwon</span>
-        <a href="https://myclassesmadebykwontaewook.notion.site/Forensics-Reverse-Engineer-3679ecccd0ca80efa804da61a8e77967">Notion portfolio</a>
-      </footer>
-    </div>
-  </body>
+    <footer class="site-footer"><span>© <span id="year">2026</span> Taewook Kwon</span><a href="https://myclassesmadebykwontaewook.notion.site/Forensics-Reverse-Engineer-3679ecccd0ca80efa804da61a8e77967" data-i18n="notionPortfolio">Notion portfolio</a></footer>
+  </div>
+</body>
 </html>

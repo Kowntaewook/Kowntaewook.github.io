@@ -1,117 +1,74 @@
 const korean = {
-  "Skip to content": "본문으로 건너뛰기",
-  "Blog": "블로그",
-  "CV (EN)": "이력서 (KO)",
-  "About": "소개",
-  "I am a student at Gyeongbuk Software Meister High School.": "경북소프트웨어마이스터고등학교에 재학 중인 권태욱입니다.",
-  "I build tools for digital investigations and study the traces left by software and security incidents. My work spans memory forensics, cross-source evidence analysis, and vulnerability research.": "디지털 수사를 돕는 도구를 만들고 소프트웨어와 보안 사고가 남긴 흔적을 분석합니다. 메모리 포렌식, 여러 출처의 증거 분석, 취약점 연구를 중심으로 작업합니다.",
-  "Selected work": "주요 프로젝트",
-  "VioletLoop": "VioletLoop",
-  "AI purple-team exercises · Docker and Caldera · 2026": "AI 퍼플팀 훈련 · Docker·Caldera · 2026",
-  "An AI purple-team workbench that runs approved Red action profiles in a disposable Docker lab or an operator-selected Caldera agent. Blue investigates evidence-linked telemetry and alerts; Purple records findings, improvement decisions, and action-by-action retests.": "승인된 Red 행동 프로필을 격리된 Docker 랩 또는 운영자가 선택한 Caldera 에이전트에서 실행하는 AI 퍼플팀 도구입니다. Blue는 행동 증거와 연결된 텔레메트리·알림을 조사하고, Purple은 findings와 개선 결정, 행동별 재시험을 기록합니다.",
-  "Project write-up": "프로젝트 소개 글",
-  "Exercise evidence": "훈련 증거",
-  "Validation results": "검증 결과",
-  "Post-Quantum DNSSEC Validation Path Analysis": "양자내성 DNSSEC 검증 경로 분석",
-  "Security research · DNSSEC validation · 2026": "보안 연구 · DNSSEC 검증 · 2026",
-  "Built an evidence-first CLI to examine ML-DSA-44 DNSSEC validation. In public-zone tests, PowerDNS Recursor 5.5 RC1 returned NOERROR + AD for a valid PQ signature and SERVFAIL for an invalid one; 10 sampled root-to-test-zone chain links passed independent verification. A direct iterative run without a recursive forwarder produced 19 new upstream queries and one DNSSEC validation after a target-subtree cache wipe. In a separate local mixed-signature lab, all three cases with at least one valid signature returned NOERROR + AD, while both double-failure cases returned SERVFAIL. Packet captures, logs, and independent signature checks support these observations.": "ML-DSA-44 DNSSEC 검증을 분석하는 증거 중심 CLI를 개발했습니다. 공개 테스트 존 실험에서 PowerDNS Recursor 5.5 RC1은 유효한 PQ 서명에 NOERROR + AD, 무효한 PQ 서명에 SERVFAIL을 반환했고, 루트부터 테스트 존까지 수집한 체인 10개 링크가 독립 검증에 통과했습니다. 재귀 포워더 없는 직접 질의 실험에서 대상 존의 캐시를 지운 뒤 상위 질의 19건과 DNSSEC 검증 1건이 새로 발생했습니다. 별도의 로컬 혼합 서명 실험에서는 유효 서명이 하나 이상인 3개 사례가 NOERROR + AD, 모두 유효하지 않은 2개 사례가 SERVFAIL이었습니다. 패킷·로그와 독립 서명 검증 결과를 함께 보관했습니다.",
-  "OSINT Pinboard": "OSINT Pinboard",
-  "Individual project · OSINT investigations · 2026": "개인 프로젝트 · OSINT 조사 · 2026",
-  "A local investigation workspace that connects photos with public-source clues by case. It extracts EXIF and OCR data, collects place and profile candidates, and supports optional image geolocation comparisons. The web UI, CLI, and REST API preserve sources, evidence, and review decisions for each finding.": "사진과 공개 출처의 단서를 사건별로 연결하는 로컬 OSINT 조사 도구입니다. EXIF·OCR 정보를 추출하고 장소·프로필 후보를 수집하며, 선택형 이미지 위치 추정 모델을 비교합니다. 웹 작업 공간·CLI·REST API에서 각 후보의 출처, 근거와 검토 결과를 관리합니다.",
-  "Tesla LTE Packet Forensics": "테슬라 LTE 패킷 포렌식",
-  "Independent analysis · Network forensics · 2026": "개인 분석 · 네트워크 포렌식 · 2026",
-  "I analyzed public LTE data-plane and control-plane captures from a Tesla security study with TShark. The report traces the last visible vehicle-originated packet, 75 later inbound frames, a TCP stream with no recorded ACK for 95.474 seconds, and registration and detach events.": "TShark로 테슬라 LTE 보안 연구의 공개 데이터면·제어면 캡처를 분석했습니다. 마지막으로 관측된 차량 발신 패킷, 이후 차량으로 향한 75개 프레임, 한 TCP 연결의 95.474초 ACK 미관측, 등록·해제 절차를 추적했습니다.",
-  "Team project · Memory forensics": "팀 프로젝트 · 메모리 포렌식",
-  "A Volatility 3 plugin for finding MCP and JSON-RPC message candidates in Windows and Linux memory images. It preserves the original bytes, process ID, virtual address, and hash so an analyst can verify each finding; a recovered message alone does not prove transmission.": "Windows와 Linux 메모리 이미지에서 MCP 및 JSON-RPC 메시지 후보를 찾는 Volatility 3 플러그인입니다. 원본 바이트, 프로세스 ID, 가상 주소와 해시를 보존해 결과를 검증할 수 있습니다. 메모리에서 발견된 메시지만으로 실제 전송을 단정하지 않습니다.",
-  "GitHub & validation": "GitHub · 검증 자료",
-  "Project page": "프로젝트 소개",
-  "Individual project · Browser memory research": "개인 프로젝트 · 브라우저 메모리 연구",
-  "A Volatility 3 plugin that extracts URL and v3 .onion strings from selected processes in Windows and Linux RAM images. Controlled browser captures show why a string in memory must not be treated as proof that a page was visited.": "Windows와 Linux RAM 이미지의 선택한 프로세스에서 URL과 v3 .onion 문자열을 추출하는 Volatility 3 플러그인입니다. 통제된 브라우저 실험을 통해 메모리의 문자열이 실제 방문의 증거가 될 수 없음을 보여줍니다.",
-  "GitHub & research results": "GitHub · 연구 결과",
-  "Individual project · Security automation": "개인 프로젝트 · 보안 자동화",
-  "A security research framework for organizing candidate findings, scoped local validation, release monitoring, and disclosure reports. Programs and observation sessions require explicit approval; its Scout stage ranks proposals from existing evidence without sending external requests.": "취약점 후보 정리, 승인 범위 내 로컬 검증, 릴리스 추적과 제보 보고서를 지원하는 보안 연구 프레임워크입니다. 프로그램과 관찰 세션은 명시적 승인을 거치며, Scout 단계는 외부 요청 없이 기존 증거로 후보의 우선순위를 정합니다.",
-  "GitHub & documentation": "GitHub · 문서",
-  "Team project · Digital forensics": "팀 프로젝트 · 디지털 포렌식",
-  "An integrated workspace for evidence registration, file system and Windows artifact analysis, search, timelines, reporting, and integrity management. I designed the overall architecture and developed the core analysis engine.": "증거 등록, 파일시스템과 Windows 아티팩트 분석, 검색, 타임라인, 보고서 작성, 무결성 관리를 한 환경에서 수행하는 도구입니다. 전체 구조를 설계하고 핵심 분석 엔진을 개발했습니다.",
-  "Pack2TheRoot Analysis": "Pack2TheRoot 취약점 분석",
-  "Vulnerability analysis · 2026": "취약점 분석 · 2026",
-  "An analysis of PackageKit's Pack2TheRoot local privilege escalation. I traced the transaction flag and authorization race through the vulnerable and patched code, reproduced the issue in a lab, and documented indicators and mitigations.": "PackageKit의 Pack2TheRoot 로컬 권한 상승 취약점을 분석했습니다. 취약·패치 코드에서 트랜잭션 플래그와 인증 경쟁 상태를 추적하고, 격리된 환경에서 재현한 뒤 침해 지표와 대응 방안을 정리했습니다.",
-  "GitHub report": "GitHub 보고서",
-  "Linux Forensic Scenario Analysis": "Linux 포렌식 시나리오 분석",
-  "Incident analysis · 2026": "침해 사고 분석 · 2026",
-  "A UAC-based incident reconstruction of a Linux worker host: shared-account SSH access, passwordless sudo, an ld.so.preload rootkit, a deleted /dev/shm payload, and outbound SSH. The payload's role as a cryptominer remains an inference from memory strings.": "UAC 아티팩트로 Linux 워커 호스트의 침해 과정을 재구성했습니다. 공유 계정 SSH 접속, 비밀번호 없는 sudo, ld.so.preload 루트킷, 삭제된 /dev/shm 페이로드와 외부 SSH 연결을 분석했습니다. 암호화폐 채굴 목적은 메모리 문자열에 근거한 추정입니다.",
-  "Recognition": "수상 및 대회",
-  "Awards": "수상",
-  "CTF results": "CTF 성적",
-  "Joint SW Meister High School Hackathon": "SW마이스터고 연합해커톤",
-  "Second place · 2026": "최우수상(2위) · 2026",
-  "Hyundai AutoEver White Hat Hacker Competition": "현대오토에버 화이트해커 경진대회",
-  "Excellence Award, third place · 2026": "우수상(3위) · 2026",
-  "ADSA+ EXPO AI & Security Convergence Ideathon": "ADSA+ EXPO AI·보안 융합 정보보호 아이디어톤",
-  "Third place · 2026": "3위 · 2026",
-  "Daegu–Gyeongbuk Cyberattack Defense Competition": "대구·경북 사이버공격 방어대회",
-  "Finals, fifth place & Special Award · 2026": "본선 5위 · 특별상 · 2026",
-  "AI Data and Information Security Alliance": "AI 데이터 정보보호 대연합",
-  "Chair's Award": "의장상",
-  "4th Youth IT Competition · C Programming": "제4회 청소년 IT경시대회 · C언어",
-  "5th Youth IT Competition · Youth AI Data Analysis": "제5회 청소년 IT경시대회 · 청소년 인공지능 데이터분석",
-  "Gold Medal · 2025": "금상 · 2025",
-  "RCE CTF Defense Competition": "RCE CTF 해킹 방어전",
-  "Honorable Mention · 2025": "장려상 · 2025",
-  "Hackastra CTF Qualifier": "Hackअस्त्र CTF 예선",
-  "10th · Finals qualified": "10위 · 본선 진출",
-  "Daegu–Gyeongbuk Cyberattack Defense Qualifier": "대구·경북 사이버공격 방어대회 예선",
-  "8th": "8위",
-  "2026 Cyber Guardians CMX CTF Qualifier": "2026 사이버가디언즈 CMX CTF 예선",
-  "13th · Finals qualified": "13위 · 본선 진출",
-  "5th": "5위",
-  "12th": "12위",
-  "22nd": "22위",
-  "28th": "28위",
-  "56th": "56위",
-  "69th": "69위",
-  "166th": "166위",
-  "294th": "294위",
-  "296th": "296위",
-  "370th": "370위",
-  "Vulnerability reports": "취약점 제보",
-  "Four HSPACE/FORGE reports were formally received by the security team. Their validity and severity assessments are still in progress.": "HSPACE/FORGE 관련 제보 4건이 보안팀에 공식 접수되었습니다. 유효성과 심각도 평가는 아직 진행 중입니다.",
-  "Team invitation code exposure": "팀 초대코드 외부 전송에 따른 정보 노출",
-  "Visitor public IP exposure": "방문자 공인 IP 정보 노출",
-  "Missing server-side authorization check": "서버 측 기능 권한 검증 누락",
-  "JWT token type validation and authentication bypass": "JWT 토큰 타입 검증 미흡에 따른 인증 우회",
-  "I also reported production source map exposure through Bugcrowd VDP and the Flourish program. The Flourish report was triaged as P5 Informational.": "Bugcrowd VDP와 Flourish 프로그램에도 프로덕션 소스맵 노출을 제보했습니다. Flourish 제보는 P5 Informational로 분류되었습니다.",
-  "Notion portfolio": "노션 포트폴리오"
+  skip: "본문으로 건너뛰기",
+  navWork: "프로젝트", navBlog: "블로그", navCv: "이력서 (KO)",
+  heroEyebrow: "디지털 포렌식 · 보안 연구",
+  heroTitle: "흔적에서 검증 가능한 결론까지.",
+  heroLede: "경북소프트웨어마이스터고등학교에 재학 중인 권태욱입니다. 조사 도구를 만들고, 관측한 증거로 어디까지 판단할 수 있는지 검증합니다.",
+  heroLink: "주요 프로젝트 보기 ↗",
+  featuredTitle: "주요 프로젝트",
+  featuredIntro: "네 프로젝트를 시작한 이유와 관측 근거, 그에 따른 판단을 정리했습니다.",
+  why: "시작한 이유", evidence: "근거", judgment: "판단", outcome: "결론과 배운 점",
+  violetTag: "개인 프로젝트 · 퍼플팀",
+  violetSummary: "실제 수집한 텔레메트리로 승인된 Red·Blue·Purple 팀 훈련을 진행하는 워크벤치입니다.",
+  violetWhy: "통제된 환경에서 공격 행동을 직접 경험하고, 그 흔적을 방어자가 어떻게 해석하는지 알고 싶어 VioletLoop를 시작했습니다.",
+  violetEvidence: "승인된 행동을 격리된 Docker 실습 환경이나 선택한 Caldera 에이전트에서 실행합니다. 실제 Docker 출력 또는 Elastic·Splunk 이벤트와 경보를 수집하고, Red의 행동과 Blue의 조사를 분리해 기록합니다.",
+  violetJudgment: "Caldera 이벤트는 실행·행동 마커, 대상 에이전트 호스트, 성공한 ability 기록이 모두 일치할 때만 해당 행동과 연결합니다. Blue에게는 Red의 숨겨진 마커를 보여주지 않고, Purple이 두 관점을 비교합니다.",
+  violetOutcome: "승인된 탐지 변경 뒤 행동별 재시험 결과와 근거 그래프를 남깁니다. 공격 행동을 방어 관점에서 설명하려면 관측된 이벤트까지 추적할 수 있어야 한다는 점을 배웠습니다.",
+  dnsTag: "개인 연구 · DNSSEC",
+  dnsSummary: "ML-DSA-44 서명을 검증하는 재귀 리졸버의 동작을 실험했습니다.",
+  dnsWhy: "리졸버의 AD 비트만으로는 양자내성 서명을 어떻게 처리했는지 설명하기 어렵습니다. 원본 응답, 리졸버 동작, 독립 서명 검증을 함께 남기고자 했습니다.",
+  dnsEvidence: "보관한 PowerDNS Recursor 5.5 RC1 실험에서 유효한 ML-DSA-44는 NOERROR + AD, 무효한 서명은 SERVFAIL이었습니다. 루트부터 테스트 존까지 표본으로 수집한 10개 링크가 독립 검증에 통과했고, 패킷·로그·파일 해시를 보관했습니다.",
+  dnsJudgment: "클라이언트 패킷과 Recursor 로그를 연결하고 서명을 별도로 검증했습니다. 통제된 혼합 서명 실험에서는 유효 서명이 하나면 수락하고 모두 무효이면 거부했습니다. 이는 DNSSEC의 유효 경로 하나 수락 규칙과 일치합니다.",
+  dnsOutcome: "시험한 조건에서 이 Recursor 버전은 ML-DSA-44 서명을 검증하고 무효 서명을 거부했습니다. 테스트 존 상위 체인은 기존 알고리즘이므로 전체 경로의 양자내성을 입증하거나 내부의 정확한 선택 경로를 단정하지는 않습니다.",
+  mcpTag: "팀 프로젝트 · 메모리 포렌식",
+  mcpSummary: "Windows·Linux 메모리에서 검토 가능한 MCP/JSON-RPC 메시지 후보를 복구합니다.",
+  mcpWhy: "일반 로그가 없더라도 AI 도구 호출의 메시지가 프로세스 메모리에 남을 수 있습니다. 팀은 발견한 바이트와 위치를 다시 확인할 수 있는 Volatility 3 플러그인을 만들었습니다.",
+  mcpEvidence: "공식 SDK 통신과 일부러 전송하지 않은 MCP 형태 객체를 포함한 Windows RAM 이미지 3개로 검증했습니다. 내보낸 레코드 1,339건의 길이·SHA-256 해시·가상 주소를 실제 프로세스 메모리와 대조했습니다.",
+  mcpJudgment: "전송하지 않은 대조 객체도 복구됐습니다. 따라서 메모리 아티팩트는 후보로 표시하고, 프로토콜 분류가 모호하면 그대로 남기며, 발견한 객체만으로 전송이나 도구 실행을 추정하지 않습니다.",
+  mcpOutcome: "플러그인은 원본과 검색 한계를 포함한 재검토 가능한 결과를 내보냅니다. 벤치마크는 작은 통제 환경의 결과이며 일반적인 탐지율은 아닙니다. 저는 추출 기능을 설계하고 실제 RAM 이미지로 검증했습니다.",
+  apexTag: "팀 프로젝트 · 포렌식 플랫폼",
+  apexSummary: "증거 등록부터 검토된 보고서까지 이어지는 로컬 데스크톱 분석 흐름입니다.",
+  apexWhy: "증거 등록, 분석, 검색, 타임라인과 보고서 작성을 한국어 친화적인 한 데스크톱 앱에서 연결하고 싶었습니다.",
+  apexEvidence: "팀은 Windows x64와 두 Mac 아키텍처용 v0.2.2 프리뷰를 배포했습니다. 릴리스에는 빌드 출처, 체크섬, 앱 기동 확인, 화면과 분석 엔진의 연동 점검 기록이 있습니다.",
+  apexJudgment: "저는 전체 구조를 설계하고 핵심 분석 엔진을 개발했습니다. 원본 위치, 불변 분석 컨텍스트, 무결성 검사와 명시적 보고서 검토를 중심에 두고 추출된 후보와 분석자가 승인한 판단을 구분했습니다.",
+  apexOutcome: "프리뷰에서 사건 작업 흐름을 연결하고 릴리스별 검증 범위를 문서화했습니다. 포렌식 화면의 결과는 원본 증거까지 되짚을 수 있어야 한다는 설계 원칙을 확인했습니다.",
+  repoLink: "저장소·문서", writeupLink: "프로젝트 글", repoEvidenceLink: "저장소·증거", archivedRunLink: "보관된 Recursor 실험", benchmarkLink: "메모리 벤치마크", releaseLink: "프리뷰 릴리스",
+  moreIndex: "그 밖의 작업", moreTitle: "다른 프로젝트와 연구", moreIntro: "작은 연구와 도구, 사고 분석입니다. 방법과 한계는 링크된 기록에 정리했습니다.",
+  teslaBrief: "WOOT 2026 논문의 공개 캡처를 다시 분석했습니다. 마지막 차량 발신 뒤 수신 방향 75개 프레임과 TCP 연결 하나의 95.474초 ACK 미관측을 확인했습니다.",
+  sourcePaper: "원 논문", sourceData: "공개 데이터", paperStudy: "논문 기반 분석",
+  osintBrief: "연구 모델 GeoCLIP·PLONK를 고정한 공개 사진 표본에서 비교했습니다. 결과가 표본마다 달라 위치 예측을 미검토 후보로 유지합니다.",
+  modelEvaluation: "모델 평가", geoclipPaper: "GeoCLIP 논문", plonkPaper: "PLONK 논문", modelStudy: "연구 모델 평가",
+  torBrief: "통제된 RAM 캡처에서 브라우저 메모리의 URL·.onion 문자열이 실제 방문 없이도 남을 수 있음을 확인했습니다.", memoryResearch: "메모리 연구",
+  iwantBrief: "승인 범위의 보안 연구, 발견 후보와 제보 기록을 정리하는 로컬 도구입니다.", securityTool: "보안 도구",
+  packBrief: "PackageKit 권한 상승 문제의 코드와 격리 실험을 분석하고 지표와 대응 방안을 정리했습니다.", vulnAnalysis: "취약점 분석",
+  linuxBrief: "수집한 Linux 호스트 아티팩트에서 접속, 권한 변화, 지속성, 외부 통신을 재구성했습니다.", incidentStudy: "사고 분석",
+  jitTitle: "브라우저 JIT 메모리 기준선", jitBrief: "Edge/V8과 Firefox/SpiderMonkey의 Windows 메모리 캡처를 비교하는 진행 중인 연구입니다. Firefox 후보는 반복 관측됐으나 비-JIT 대조군이 없어 JIT 고유 결과라고 결론 내리지 않았습니다.", inProgress: "진행 중",
+  recognitionIndex: "프로젝트 밖의 기록", recognitionTitle: "수상 및 대회", recognitionIntro: "수상과 대회 성적을 모았습니다. 전체 이력은 CV에서 볼 수 있습니다.", viewRecognition: "수상·CTF 성적 펼치기", awards: "수상", ctf: "CTF 성적",
+  a1: "SW마이스터고 연합해커톤", a1r: "최우수상(2위) · 2026", a2: "현대오토에버 화이트해커 경진대회", a2r: "우수상(3위) · 2026", a3: "ADSA+ EXPO AI·보안 융합 정보보호 아이디어톤", a3r: "3위 · 2026", a4: "대구·경북 사이버공격 방어대회", a4r: "본선 5위 · 특별상 · 2026", a5: "AI 데이터 정보보호 대연합", a5r: "의장상", a6: "제4회 청소년 IT경시대회 · C언어", a7: "제5회 청소년 IT경시대회 · 청소년 인공지능 데이터분석", a6r: "금상 · 2025", a8: "RCE CTF 해킹 방어전", a8r: "장려상 · 2025",
+  c1: "Hackastra CTF 예선", c1r: "10위 · 본선 진출", c2: "대구·경북 사이버공격 방어대회 예선", c2r: "8위", c3: "2026 사이버가디언즈 CMX CTF 예선", c3r: "13위 · 본선 진출", c4r: "5위", c5r: "12위", c6r: "22위", c7r: "28위", c8r: "56위", c9r: "69위", c10r: "166위", c11r: "294위", c12r: "296위", c13r: "370위",
+  disclosureLabel: "취약점 제보", disclosureText: "협조적인 취약점 제보를 위해 범위와 근거를 문서화합니다. 검토가 진행 중인 상세 내용은 이 페이지에 싣지 않았습니다.", notionPortfolio: "노션 포트폴리오"
 };
 
-const translatable = document.querySelectorAll(
-  ".skip-link, .site-header nav a, main h2, main h3, main p, main a, main li span, .site-footer a"
-);
 const toggle = document.getElementById("language-toggle");
+const elements = document.querySelectorAll("[data-i18n]");
+for (const element of elements) element.dataset.english = element.textContent.trim();
 
 function setLanguage(language) {
   document.documentElement.lang = language;
-  translatable.forEach((element) => {
-    const english = element.dataset.english ?? element.textContent.trim();
-    element.dataset.english = english;
-    element.textContent = language === "ko" ? (korean[english] ?? english) : english;
-  });
-  document.querySelector(".portrait-frame img").alt =
-    language === "ko" ? "권태욱의 사진" : "Portrait of Taewook Kwon";
+  for (const element of elements) {
+    element.textContent = language === "ko" ? (korean[element.dataset.i18n] ?? element.dataset.english) : element.dataset.english;
+  }
   document.getElementById("cv-link").href = language === "ko"
     ? "./assets/Taewook_Kwon_CV_KO_2026-12-11.pdf"
     : "./assets/Taewook_Kwon_CV_EN_2026-12-11.pdf";
-  document.title = language === "ko"
-    ? "권태욱 | 디지털 포렌식"
-    : "Taewook Kwon | Digital Forensics";
+  document.querySelector(".portrait-frame img").alt = language === "ko" ? "권태욱의 사진" : "Portrait of Taewook Kwon";
+  document.title = language === "ko" ? "권태욱 | 디지털 포렌식" : "Taewook Kwon | Digital Forensics";
   toggle.setAttribute("aria-label", language === "ko" ? "Switch to English" : "Switch to Korean");
   toggle.setAttribute("aria-pressed", String(language === "ko"));
-  try { localStorage.setItem("portfolio-language", language); } catch {}
+  try { localStorage.setItem("portfolio-language", language); } catch { /* Storage may be disabled. */ }
 }
 
 let savedLanguage = "en";
-try { savedLanguage = localStorage.getItem("portfolio-language") === "ko" ? "ko" : "en"; } catch {}
+try { savedLanguage = localStorage.getItem("portfolio-language") === "ko" ? "ko" : "en"; } catch { /* Storage may be disabled. */ }
 setLanguage(savedLanguage);
-toggle.addEventListener("click", () => {
-  setLanguage(document.documentElement.lang === "en" ? "ko" : "en");
-});
+toggle.addEventListener("click", () => setLanguage(document.documentElement.lang === "ko" ? "en" : "ko"));
