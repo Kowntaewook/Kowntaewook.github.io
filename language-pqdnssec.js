@@ -22,7 +22,7 @@ const korean = {
   dnsOutcome: "시험한 조건에서 이 Recursor 버전은 ML-DSA-44 서명을 검증하고 무효 서명을 거부했습니다. 테스트 존 상위 체인은 기존 알고리즘이므로 전체 경로의 양자내성을 입증하거나 내부의 정확한 선택 경로를 단정하지는 않습니다.",
   mcpTag: "팀 프로젝트 · 메모리 포렌식",
   mcpSummary: "Windows·Linux 메모리에서 검토 가능한 MCP/JSON-RPC 메시지 후보를 복구합니다.",
-  mcpWhy: "일반 로그가 없더라도 AI 도구 호출의 메시지가 프로세스 메모리에 남을 수 있습니다. 팀은 발견한 바이트와 위치를 다시 확인할 수 있는 Volatility 3 플러그인을 만들었습니다.",
+  mcpWhy: "MCPRecon은 휘발성 메모리에서 MCP 활동을 재구성할 수 있음을 이미 보여줬습니다. 공개 RAM 샘플을 분석한 뒤, 우리 팀은 Volatility 3 플러그인에서 원본 바이트와 대조할 수 있는 후보 및 검색 범위를 직접 내보내는 방법을 연구했습니다.",
   mcpEvidence: "공식 SDK 통신과 일부러 전송하지 않은 MCP 형태 객체를 포함한 Windows RAM 이미지 3개로 검증했습니다. 내보낸 레코드 1,339건의 길이·SHA-256 해시·가상 주소를 실제 프로세스 메모리와 대조했습니다.",
   mcpJudgment: "전송하지 않은 대조 객체도 복구됐습니다. 따라서 메모리 아티팩트는 후보로 표시하고, 프로토콜 분류가 모호하면 그대로 남기며, 발견한 객체만으로 전송이나 도구 실행을 추정하지 않습니다.",
   mcpOutcome: "플러그인은 원본과 검색 한계를 포함한 재검토 가능한 결과를 내보냅니다. 벤치마크는 작은 통제 환경의 결과이며 일반적인 탐지율은 아닙니다. 저는 추출 기능을 설계하고 실제 RAM 이미지로 검증했습니다.",
@@ -32,7 +32,7 @@ const korean = {
   apexEvidence: "팀은 Windows x64와 두 Mac 아키텍처용 v0.2.2 프리뷰를 배포했습니다. 릴리스에는 빌드 출처, 체크섬, 앱 기동 확인, 화면과 분석 엔진의 연동 점검 기록이 있습니다.",
   apexJudgment: "저는 전체 구조를 설계하고 핵심 분석 엔진을 개발했습니다. 원본 위치, 불변 분석 컨텍스트, 무결성 검사와 명시적 보고서 검토를 중심에 두고 추출된 후보와 분석자가 승인한 판단을 구분했습니다.",
   apexOutcome: "프리뷰에서 사건 작업 흐름을 연결하고 릴리스별 검증 범위를 문서화했습니다. 포렌식 화면의 결과는 원본 증거까지 되짚을 수 있어야 한다는 설계 원칙을 확인했습니다.",
-  repoLink: "저장소·문서", writeupLink: "프로젝트 글", repoEvidenceLink: "저장소·증거", archivedRunLink: "보관된 Recursor 실험", benchmarkLink: "메모리 벤치마크", releaseLink: "프리뷰 릴리스",
+  repoLink: "저장소·문서", writeupLink: "프로젝트 글", repoEvidenceLink: "저장소·증거", archivedRunLink: "보관된 Recursor 실험", benchmarkLink: "메모리 벤치마크", mcpReconPaper: "MCPRecon 논문", mcpComparison: "통제된 비교 실험", releaseLink: "프리뷰 릴리스",
   moreIndex: "그 밖의 작업", moreTitle: "다른 프로젝트와 연구", moreIntro: "작은 연구와 도구, 사고 분석입니다. 방법과 한계는 링크된 기록에 정리했습니다.",
   teslaBrief: "WOOT 2026 논문의 공개 캡처를 다시 분석했습니다. 마지막 차량 발신 뒤 수신 방향 75개 프레임과 TCP 연결 하나의 95.474초 ACK 미관측을 확인했습니다.",
   sourcePaper: "원 논문", sourceData: "공개 데이터", paperStudy: "논문 기반 분석",
@@ -46,7 +46,14 @@ const korean = {
   recognitionIndex: "프로젝트 밖의 기록", recognitionTitle: "수상 및 대회", recognitionIntro: "수상과 대회 성적을 모았습니다. 전체 이력은 CV에서 볼 수 있습니다.", viewRecognition: "수상·CTF 성적 펼치기", awards: "수상", ctf: "CTF 성적",
   a1: "SW마이스터고 연합해커톤", a1r: "최우수상(2위) · 2026", a2: "현대오토에버 화이트해커 경진대회", a2r: "우수상(3위) · 2026", a3: "ADSA+ EXPO AI·보안 융합 정보보호 아이디어톤", a3r: "3위 · 2026", a4: "대구·경북 사이버공격 방어대회", a4r: "본선 5위 · 특별상 · 2026", a5: "AI 데이터 정보보호 대연합", a5r: "의장상", a6: "제4회 청소년 IT경시대회 · C언어", a7: "제5회 청소년 IT경시대회 · 청소년 인공지능 데이터분석", a6r: "금상 · 2025", a8: "RCE CTF 해킹 방어전", a8r: "장려상 · 2025",
   c1: "Hackastra CTF 예선", c1r: "10위 · 본선 진출", c2: "대구·경북 사이버공격 방어대회 예선", c2r: "8위", c3: "2026 사이버가디언즈 CMX CTF 예선", c3r: "13위 · 본선 진출", c4r: "5위", c5r: "12위", c6r: "22위", c7r: "28위", c8r: "56위", c9r: "69위", c10r: "166위", c11r: "294위", c12r: "296위", c13r: "370위",
-  disclosureLabel: "취약점 제보", disclosureText: "협조적인 취약점 제보를 위해 범위와 근거를 문서화합니다. 검토가 진행 중인 상세 내용은 이 페이지에 싣지 않았습니다.", notionPortfolio: "노션 포트폴리오"
+  reportsTitle: "취약점 제보",
+  reportsIntro: "HSPACE/FORGE 관련 제보 4건이 보안팀에 공식 접수되었습니다. 유효성과 심각도 평가는 아직 진행 중입니다.",
+  report38: "팀 초대코드 외부 전송에 따른 정보 노출",
+  report40: "방문자 공인 IP 정보 노출",
+  report41: "서버 측 기능 권한 검증 누락",
+  report42: "JWT 토큰 타입 검증 미흡에 따른 인증 우회",
+  reportsOutro: "Bugcrowd VDP와 Flourish 프로그램에도 프로덕션 소스맵 노출을 제보했습니다. Flourish 제보는 P5 Informational로 분류되었습니다.",
+  notionPortfolio: "노션 포트폴리오"
 };
 
 const toggle = document.getElementById("language-toggle");

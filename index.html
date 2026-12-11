@@ -9,8 +9,8 @@
   <meta property="og:description" content="Four selected projects and research notes in digital forensics and security." />
   <meta property="og:type" content="website" />
   <title>Taewook Kwon | Digital Forensics</title>
-  <link rel="stylesheet" href="./styles.css?v=2026-12-11-focus" />
-  <script src="./language-pqdnssec.js?v=2026-12-11-focus" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=2026-12-11-reports" />
+  <script src="./language-pqdnssec.js?v=2026-12-11-reports" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#content" data-i18n="skip">Skip to content</a>
@@ -65,12 +65,12 @@
         <article class="case-study" aria-labelledby="mcp-title">
           <div class="case-head"><span class="case-index">03</span><div><p class="case-tag" data-i18n="mcpTag">Team project · Memory forensics</p><h3 id="mcp-title">MCPTrace</h3><p class="case-summary" data-i18n="mcpSummary">Recovering reviewable MCP/JSON-RPC candidates from Windows and Linux memory.</p></div><a class="case-arrow" href="https://github.com/Kowntaewook/MCPTrace" aria-label="MCPTrace on GitHub">↗</a></div>
           <dl class="case-grid">
-            <div><dt data-i18n="why">Why</dt><dd data-i18n="mcpWhy">An AI tool call may leave a message in process memory when ordinary logs are unavailable. Our team built a Volatility 3 plugin to preserve those bytes with enough context to audit the finding.</dd></div>
+            <div><dt data-i18n="why">Why</dt><dd data-i18n="mcpWhy">MCPRecon had already shown that MCP activity can be reconstructed from volatile memory. After analyzing its public RAM sample, our team asked how to export byte-verifiable candidates and scan coverage directly from a Volatility 3 plugin.</dd></div>
             <div><dt data-i18n="evidence">Evidence</dt><dd data-i18n="mcpEvidence">Three fresh Windows RAM captures included known SDK traffic and deliberately unsent MCP-shaped objects. All 1,339 exported records were checked against process memory at their reported addresses, including their lengths and SHA-256 hashes.</dd></div>
             <div><dt data-i18n="judgment">Judgment</dt><dd data-i18n="mcpJudgment">The unsent controls were also recovered. We therefore report a memory artifact as a candidate, keep ambiguous protocol signals visible, and avoid inferring transmission or tool execution from the recovered object alone.</dd></div>
             <div><dt data-i18n="outcome">Outcome & lesson</dt><dd data-i18n="mcpOutcome">The plugin exports reproducible evidence and scan limits for review. The benchmark measures a small controlled fixture, so it is not a general detection rate. I designed the extraction feature and validated it on real RAM images.</dd></div>
           </dl>
-          <div class="case-links"><a href="https://github.com/Kowntaewook/MCPTrace" data-i18n="repoLink">Repository & documentation</a><a href="https://github.com/Kowntaewook/MCPTrace/blob/main/docs/windows-memory-benchmark.md" data-i18n="benchmarkLink">Memory benchmark</a></div>
+          <div class="case-links"><a href="https://github.com/Kowntaewook/MCPTrace" data-i18n="repoLink">Repository & documentation</a><a href="https://dfrws.org/presentation/with-or-without-logs-reconstructing-model-context-protocol-activity-from-volatile-memory/" data-i18n="mcpReconPaper">MCPRecon paper</a><a href="https://github.com/Kowntaewook/MCPTrace/blob/research/isdfs-mcprecon-comparison/validation/mcprecon_comparison/README.md" data-i18n="mcpComparison">Controlled comparison</a></div>
         </article>
 
         <article class="case-study" aria-labelledby="apex-title">
@@ -131,7 +131,17 @@
         </details>
       </section>
 
-      <aside class="disclosure" aria-label="Disclosure practice"><span class="eyebrow" data-i18n="disclosureLabel">Disclosure practice</span><p data-i18n="disclosureText">I document scope and evidence for coordinated vulnerability reports. Details remain off this page while reviews are ongoing.</p></aside>
+      <section class="reports" aria-labelledby="reports-title">
+        <h2 id="reports-title" data-i18n="reportsTitle">Vulnerability reports</h2>
+        <p data-i18n="reportsIntro">Four HSPACE/FORGE reports were formally received by the security team. Their validity and severity assessments are still in progress.</p>
+        <ul class="report-list">
+          <li><span>HVE-2026-0038</span><span data-i18n="report38">Team invitation code exposure</span></li>
+          <li><span>HVE-2026-0040</span><span data-i18n="report40">Visitor public IP exposure</span></li>
+          <li><span>HVE-2026-0041</span><span data-i18n="report41">Missing server-side authorization check</span></li>
+          <li><span>HVE-2026-0042</span><span data-i18n="report42">JWT token type validation and authentication bypass</span></li>
+        </ul>
+        <p data-i18n="reportsOutro">I also reported production source map exposure through Bugcrowd VDP and the Flourish program. The Flourish report was triaged as P5 Informational.</p>
+      </section>
     </main>
 
     <footer class="site-footer"><span>© <span id="year">2026</span> Taewook Kwon</span><a href="https://myclassesmadebykwontaewook.notion.site/Forensics-Reverse-Engineer-3679ecccd0ca80efa804da61a8e77967" data-i18n="notionPortfolio">Notion portfolio</a></footer>
