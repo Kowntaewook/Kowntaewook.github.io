@@ -42,6 +42,7 @@ const korean = {
   iwantBrief: "승인 범위의 보안 연구, 발견 후보와 제보 기록을 정리하는 로컬 도구입니다.", securityTool: "보안 도구",
   packBrief: "PackageKit 권한 상승 문제의 코드와 격리 실험을 분석하고 지표와 대응 방안을 정리했습니다.", vulnAnalysis: "취약점 분석",
   linuxBrief: "수집한 Linux 호스트 아티팩트에서 접속, 권한 변화, 지속성, 외부 통신을 재구성했습니다.", incidentStudy: "사고 분석",
+  ctfWritingTitle: "CTF 풀이와 기술 글 ↗", ctfWritingBrief: "블로그에 CTF 문제에서 확인한 아티팩트, 검증한 가설, 풀이 과정을 기록합니다.", writing: "글쓰기",
   jitTitle: "브라우저 JIT 메모리 기준선", jitBrief: "Edge/V8과 Firefox/SpiderMonkey의 Windows 메모리 캡처를 비교하는 진행 중인 연구입니다. Firefox 후보는 반복 관측됐으나 비-JIT 대조군이 없어 JIT 고유 결과라고 결론 내리지 않았습니다.", inProgress: "진행 중",
   recognitionIndex: "프로젝트 밖의 기록", recognitionTitle: "수상 및 대회", recognitionIntro: "수상과 대회 성적을 모았습니다. 전체 이력은 CV에서 볼 수 있습니다.", viewRecognition: "수상·CTF 성적 펼치기", awards: "수상", ctf: "CTF 성적",
   a1: "SW마이스터고 연합해커톤", a1r: "최우수상(2위) · 2026", a2: "현대오토에버 화이트해커 경진대회", a2r: "우수상(3위) · 2026", a3: "ADSA+ EXPO AI·보안 융합 정보보호 아이디어톤", a3r: "3위 · 2026", a4: "대구·경북 사이버공격 방어대회", a4r: "본선 5위 · 특별상 · 2026", a5: "AI 데이터 정보보호 대연합", a5r: "의장상", a6: "제4회 청소년 IT경시대회 · C언어", a7: "제5회 청소년 IT경시대회 · 청소년 인공지능 데이터분석", a6r: "금상 · 2025", a8: "RCE CTF 해킹 방어전", a8r: "장려상 · 2025",
