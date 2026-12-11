@@ -8,7 +8,7 @@ const korean = {
   "Selected work": "주요 프로젝트",
   "VioletLoop": "VioletLoop",
   "Purple-team research · Local simulation · 2026": "퍼플팀 연구 · 로컬 시뮬레이션 · 2026",
-  "A local workbench for synthetic purple-team exercises. Separate Red and Blue agents act in fictional scenarios while an independent judge records detections, misses, false positives, and missing telemetry. An event graph links decisions to evidence; fixed-input retests show how Blue's decisions change. In one 10-case synthetic evaluation, the tested local Ollama Blue model detected 37 of 38 testable turns versus 20 of 38 for the deterministic baseline, with 6 versus 0 false positives. VioletLoop does not connect to live targets or a SIEM.": "가상 퍼플팀 훈련을 위한 로컬 워크벤치입니다. Red·Blue 에이전트를 분리하고 독립 판정기가 탐지, 미탐, 오탐, 수집되지 않은 텔레메트리를 기록합니다. 이벤트 그래프로 판단 근거를 추적하고, Red 계획과 증거를 고정한 재시험으로 Blue 판단의 변화를 비교합니다. 한 차례의 10개 가상 사례 평가에서 테스트한 로컬 Ollama Blue 모델은 관측 가능한 38개 턴 중 37개를 탐지했고 결정적 기본 에이전트는 20개를 탐지했지만, 오탐은 각각 6건과 0건이었습니다. 실제 호스트나 SIEM에는 연결하지 않습니다.",
+  "A local workbench for synthetic purple-team exercises. Separate Red and Blue agents act in fictional scenarios while an independent judge records detections, misses, false positives, and missing telemetry. An event graph links decisions to evidence; fixed-input retests show how Blue's decisions change.": "가상 퍼플팀 훈련을 위한 로컬 워크벤치입니다. Red·Blue 에이전트를 분리하고 독립 판정기가 탐지, 미탐, 오탐, 수집되지 않은 텔레메트리를 기록합니다. 이벤트 그래프로 판단 근거를 추적하고, Red 계획과 증거를 고정한 재시험으로 Blue 판단의 변화를 비교합니다.",
   "Validation results": "검증 결과",
   "Post-Quantum DNSSEC Validation Path Analysis": "양자내성 DNSSEC 검증 경로 분석",
   "Security research · DNSSEC validation · 2026": "보안 연구 · DNSSEC 검증 · 2026",
