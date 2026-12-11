@@ -10,7 +10,7 @@
   <meta property="og:type" content="website" />
   <title>Taewook Kwon | Digital Forensics</title>
   <link rel="stylesheet" href="./styles.css?v=2026-12-11-footer" />
-  <script src="./language-pqdnssec.js?v=2026-12-11-footer" defer></script>
+  <script src="./language-pqdnssec.js?v=2026-12-11-violet-summary" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#content" data-i18n="skip">Skip to content</a>
@@ -41,10 +41,10 @@
         <div class="section-heading"><p class="eyebrow">01 / 04</p><div><h2 id="work-title" data-i18n="featuredTitle">Selected projects</h2><p data-i18n="featuredIntro">Four projects, each told through the question, the evidence, and the judgment it led to.</p></div></div>
 
         <article class="case-study" aria-labelledby="violet-title">
-          <div class="case-head"><span class="case-index">01</span><div><p class="case-tag" data-i18n="violetTag">Individual project · Purple team</p><h3 id="violet-title">VioletLoop</h3><p class="case-summary" data-i18n="violetSummary">A workbench for approved Red, Blue, and Purple team exercises using observed telemetry.</p></div><a class="case-arrow" href="https://github.com/Kowntaewook/VioletLoop" aria-label="VioletLoop on GitHub">↗</a></div>
+          <div class="case-head"><span class="case-index">01</span><div><p class="case-tag" data-i18n="violetTag">Individual project · Purple team</p><h3 id="violet-title">VioletLoop</h3><p class="case-summary" data-i18n="violetSummary">An AI purple-team tool that connects Red actions, Blue's log and alert investigation, and Purple's findings and retests in one evidence trail.</p></div><a class="case-arrow" href="https://github.com/Kowntaewook/VioletLoop" aria-label="VioletLoop on GitHub">↗</a></div>
           <dl class="case-grid">
             <div><dt data-i18n="why">Why</dt><dd data-i18n="violetWhy">I started VioletLoop to gain hands-on offensive experience in a controlled setting and understand how defenders interpret the traces an action leaves.</dd></div>
-            <div><dt data-i18n="evidence">Evidence</dt><dd data-i18n="violetEvidence">An approved behavior runs in an isolated Docker lab or through a selected Caldera agent. VioletLoop collects actual Docker output or Elastic/Splunk events and alerts, then records the Red action and Blue investigation separately.</dd></div>
+            <div><dt data-i18n="evidence">Evidence</dt><dd data-i18n="violetEvidence">In the Docker lab, an approved Red action produces target audit output and local alerts. With a selected Caldera agent, the tool can collect matching Elastic or Splunk events and alerts. Red actions and Blue's independent investigation are recorded separately.</dd></div>
             <div><dt data-i18n="judgment">Judgment</dt><dd data-i18n="violetJudgment">I link a Caldera event to an action only when its run and action markers, agent host, and successful ability record agree. Blue sees the events without Red's hidden markers; Purple compares both views.</dd></div>
             <div><dt data-i18n="outcome">Outcome & lesson</dt><dd data-i18n="violetOutcome">The exercise produces an evidence graph and an action-by-action retest after an approved detection change. Offensive execution is useful only when the resulting defensive claim can be traced back to observed events.</dd></div>
           </dl>
