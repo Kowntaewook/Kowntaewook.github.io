@@ -1,6 +1,6 @@
 const korean = {
   skip: "본문으로 건너뛰기",
-  navWork: "프로젝트", navBlog: "블로그", navCv: "이력서 (KO)",
+  navWork: "프로젝트", navAwards: "수상", navBlog: "블로그", navCv: "이력서 (KO)",
   heroEyebrow: "디지털 포렌식 · 보안 연구",
   heroTitle: "흔적에서 검증 가능한 결론까지.",
   heroLede: "경북소프트웨어마이스터고등학교에 재학 중인 권태욱입니다. 조사 도구를 만들고, 관측한 증거로 어디까지 판단할 수 있는지 검증합니다.",
@@ -44,8 +44,10 @@ const korean = {
   linuxBrief: "수집한 Linux 호스트 아티팩트에서 접속, 권한 변화, 지속성, 외부 통신을 재구성했습니다.", incidentStudy: "사고 분석",
   ctfWritingTitle: "CTF 풀이와 기술 글 ↗", ctfWritingBrief: "블로그에 CTF 문제에서 확인한 아티팩트, 검증한 가설, 풀이 과정을 기록합니다.", writing: "글쓰기",
   jitTitle: "브라우저 JIT 메모리 기준선", jitBrief: "Edge/V8과 Firefox/SpiderMonkey의 Windows 메모리 캡처를 비교하는 진행 중인 연구입니다. Firefox 후보는 반복 관측됐으나 비-JIT 대조군이 없어 JIT 고유 결과라고 결론 내리지 않았습니다.", inProgress: "진행 중",
-  recognitionIndex: "프로젝트 밖의 기록", recognitionTitle: "수상 및 대회", recognitionIntro: "수상과 대회 성적을 모았습니다. 전체 이력은 CV에서 볼 수 있습니다.", viewRecognition: "수상·CTF 성적 펼치기", awards: "수상", ctf: "CTF 성적",
+  recognitionIndex: "프로젝트 밖의 기록", recognitionTitle: "수상 및 대회", recognitionIntro: "사이버보안, 소프트웨어 개발, 응용 AI 분야의 주요 수상입니다.", allAwards: "전체 수상·CTF 성적 보기 ↗",
+  awardsEyebrow: "대외 활동", awardsHeroTitle: "수상 및 대회", awardsHeroIntro: "사이버보안, 소프트웨어 개발, 응용 AI 분야에서 받은 상과 대회 성적입니다.", awardsSection: "수상", ctf: "CTF 성적", ctfIntro: "대회별 성적", backHome: "포트폴리오로 돌아가기 ↗",
   a1: "SW마이스터고 연합해커톤", a1r: "최우수상(2위) · 2026", a2: "현대오토에버 화이트해커 경진대회", a2r: "우수상(3위) · 2026", a3: "ADSA+ EXPO AI·보안 융합 정보보호 아이디어톤", a3r: "3위 · 2026", a4: "대구·경북 사이버공격 방어대회", a4r: "본선 5위 · 특별상 · 2026", a5: "AI 데이터 정보보호 대연합", a5r: "의장상", a6: "제4회 청소년 IT경시대회 · C언어", a7: "제5회 청소년 IT경시대회 · 청소년 인공지능 데이터분석", a6r: "금상 · 2025", a8: "RCE CTF 해킹 방어전", a8r: "장려상 · 2025",
+  a1short: "최우수상(2위)", a2short: "우수상(3위)", a3short: "3위", a4short: "본선 5위 · 특별상", a6short: "금상", a7short: "금상", a8short: "장려상",
   c1: "Hackastra CTF 예선", c1r: "10위 · 본선 진출", c2: "대구·경북 사이버공격 방어대회 예선", c2r: "8위", c3: "2026 사이버가디언즈 CMX CTF 예선", c3r: "13위 · 본선 진출", c4r: "5위", c5r: "12위", c6r: "22위", c7r: "28위", c8r: "56위", c9r: "69위", c10r: "166위", c11r: "294위", c12r: "296위", c13r: "370위",
   reportsTitle: "취약점 제보",
   reportsIntro: "HSPACE/FORGE 관련 제보 4건이 보안팀에 공식 접수되었습니다. 유효성과 심각도 평가는 아직 진행 중입니다.",
@@ -65,11 +67,13 @@ function setLanguage(language) {
   for (const element of elements) {
     element.textContent = language === "ko" ? (korean[element.dataset.i18n] ?? element.dataset.english) : element.dataset.english;
   }
-  document.getElementById("cv-link").href = language === "ko"
-    ? "./assets/Taewook_Kwon_CV_KO_2026-12-11.pdf"
-    : "./assets/Taewook_Kwon_CV_EN_2026-12-11.pdf";
-  document.querySelector(".portrait-frame img").alt = language === "ko" ? "권태욱의 사진" : "Portrait of Taewook Kwon";
-  document.title = language === "ko" ? "권태욱 | 디지털 포렌식" : "Taewook Kwon | Digital Forensics";
+  const assetRoot = document.documentElement.dataset.assetRoot ?? "./assets/";
+  document.getElementById("cv-link").href = `${assetRoot}Taewook_Kwon_CV_${language === "ko" ? "KO" : "EN"}_2026-12-11.pdf`;
+  const portrait = document.querySelector(".portrait-frame img");
+  if (portrait) portrait.alt = language === "ko" ? "권태욱의 사진" : "Portrait of Taewook Kwon";
+  document.title = document.documentElement.dataset.page === "awards"
+    ? (language === "ko" ? "수상 및 대회 | 권태욱" : "Honors & Awards | Taewook Kwon")
+    : (language === "ko" ? "권태욱 | 디지털 포렌식" : "Taewook Kwon | Digital Forensics");
   toggle.setAttribute("aria-label", language === "ko" ? "Switch to English" : "Switch to Korean");
   toggle.setAttribute("aria-pressed", String(language === "ko"));
   try { localStorage.setItem("portfolio-language", language); } catch { /* Storage may be disabled. */ }
