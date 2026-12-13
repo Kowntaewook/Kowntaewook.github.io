@@ -69,7 +69,7 @@ function setLanguage(language) {
     element.textContent = language === "ko" ? (korean[element.dataset.i18n] ?? element.dataset.english) : element.dataset.english;
   }
   const assetRoot = document.documentElement.dataset.assetRoot ?? "./assets/";
-  document.getElementById("cv-link").href = `${assetRoot}Taewook_Kwon_CV_${language === "ko" ? "KO" : "EN"}_2026-12-11.pdf`;
+  document.getElementById("cv-link").href = `${assetRoot}Taewook_Kwon_CV_${language === "ko" ? "KO" : "EN"}_2026-12-13.pdf`;
   const portrait = document.querySelector(".portrait-frame img");
   if (portrait) portrait.alt = language === "ko" ? "권태욱의 사진" : "Portrait of Taewook Kwon";
   document.title = document.documentElement.dataset.page === "awards"
