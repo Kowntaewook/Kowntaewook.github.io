@@ -34,7 +34,7 @@ const korean = {
   apexOutcome: "프리뷰에서 사건 작업 흐름을 연결하고 릴리스별 검증 범위를 문서화했습니다. 포렌식 화면의 결과는 원본 증거까지 되짚을 수 있어야 한다는 설계 원칙을 확인했습니다.",
   repoLink: "저장소·문서", writeupLink: "프로젝트 글", repoEvidenceLink: "저장소·증거", archivedRunLink: "보관된 Recursor 실험", benchmarkLink: "메모리 벤치마크", mcpReconPaper: "MCPRecon 논문", mcpComparison: "통제된 비교 실험", releaseLink: "프리뷰 릴리스",
   moreIndex: "그 밖의 작업", moreTitle: "다른 프로젝트와 연구", moreIntro: "작은 연구와 도구, 사고 분석입니다. 방법과 한계는 링크된 기록에 정리했습니다.",
-  offensiveBrief: "CTFd 문제를 격리된 Docker 작업공간에서 AI 풀이 에이전트로 병렬 분석하고 과정과 제출 결과를 기록하는 로컬 관제 도구입니다. CTFd가 승인한 제출만 해결로 표시합니다.", ctfTool: "CTF 도구",
+  offensiveBrief: "CTFd에 새로 공개된 문제를 감지하고 분야별 AI 풀이 에이전트를 격리된 Docker 환경에서 병렬 실행하는 자동 CTF 솔버입니다. 풀이 과정과 CTFd가 승인한 결과를 기록합니다.", ctfTool: "자동 CTF 솔버",
   teslaBrief: "WOOT 2026 논문의 공개 캡처를 다시 분석했습니다. 마지막 차량 발신 뒤 수신 방향 75개 프레임과 TCP 연결 하나의 95.474초 ACK 미관측을 확인했습니다.",
   sourcePaper: "원 논문", sourceData: "공개 데이터", paperStudy: "논문 기반 분석",
   osintBrief: "연구 모델 GeoCLIP·PLONK를 고정한 공개 사진 표본에서 비교했습니다. 결과가 표본마다 달라 위치 예측을 미검토 후보로 유지합니다.",
