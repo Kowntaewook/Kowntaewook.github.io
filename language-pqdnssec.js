@@ -9,7 +9,7 @@ const korean = {
   featuredIntro: "네 프로젝트를 시작한 이유와 관측 근거, 그에 따른 판단을 정리했습니다.",
   why: "시작한 이유", evidence: "근거", judgment: "판단", outcome: "결론과 배운 점",
   violetTag: "개인 프로젝트 · 퍼플팀",
-  violetSummary: "Red의 행동, Blue의 로그·알림 조사, Purple의 개선 검토를 하나의 증거 흐름으로 연결하는 AI 퍼플팀 훈련 도구입니다.",
+  violetSummary: "승인된 Red 행동, Blue의 로그·알림 조사, Purple의 근거 기반 개선·재시험을 하나의 증거 흐름으로 연결하는 AI 퍼플팀 연습·검증 워크벤치입니다.",
   violetWhy: "통제된 환경에서 공격 행동을 직접 경험하고, 그 흔적을 방어자가 어떻게 해석하는지 알고 싶어 VioletLoop를 시작했습니다.",
   violetEvidence: "Docker 랩에서는 승인된 Red 행동으로 대상의 감사 기록과 로컬 경보를 수집합니다. 선택한 Caldera 에이전트를 쓰는 경우에는 해당 Elastic·Splunk 이벤트와 경보를 수집할 수 있습니다. Red 행동과 Blue의 독립적인 조사를 분리해 기록합니다.",
   violetJudgment: "Caldera 이벤트는 실행·행동 마커, 대상 에이전트 호스트, 성공한 ability 기록이 모두 일치할 때만 해당 행동과 연결합니다. Blue에게는 Red의 숨겨진 마커를 보여주지 않고, Purple이 두 관점을 비교합니다.",
@@ -69,7 +69,7 @@ function setLanguage(language) {
     element.textContent = language === "ko" ? (korean[element.dataset.i18n] ?? element.dataset.english) : element.dataset.english;
   }
   const assetRoot = document.documentElement.dataset.assetRoot ?? "./assets/";
-  document.getElementById("cv-link").href = `${assetRoot}Taewook_Kwon_CV_${language === "ko" ? "KO" : "EN"}_2026-12-13.pdf`;
+  document.getElementById("cv-link").href = `${assetRoot}Taewook_Kwon_CV_${language === "ko" ? "KO" : "EN"}_2026-12-15.pdf`;
   const portrait = document.querySelector(".portrait-frame img");
   if (portrait) portrait.alt = language === "ko" ? "권태욱의 사진" : "Portrait of Taewook Kwon";
   document.title = document.documentElement.dataset.page === "awards"
