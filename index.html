@@ -10,7 +10,7 @@
   <meta property="og:type" content="website" />
   <title>Taewook Kwon | Digital Forensics</title>
   <link rel="stylesheet" href="./styles.css?v=2026-12-17-intro-sram" />
-  <script src="./language-pqdnssec.js?v=2026-12-17-sram-featured" defer></script>
+  <script src="./language-pqdnssec.js?v=2026-12-17-sram-study" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#content" data-i18n="skip">Skip to content</a>
@@ -52,14 +52,14 @@
         <div class="section-heading"><p class="eyebrow">01 / 04</p><div><h2 id="work-title" data-i18n="featuredTitle">Selected projects</h2><p data-i18n="featuredIntro">Four projects, each told through the question, the evidence, and the judgment it led to.</p></div></div>
 
         <article class="case-study" aria-labelledby="sram-title">
-          <div class="case-head"><span class="case-index">01</span><div><p class="case-tag" data-i18n="sramTag">Individual research · Embedded hardware security</p><h3 id="sram-title">SRAM PUF CLI</h3><p class="case-summary" data-i18n="sramSummary">Estimating SRAM PUF bit mismatch rates with fewer startup records, then testing whether correction rules transfer to other chips.</p></div><a class="case-arrow" href="https://github.com/Kowntaewook/sram-puf-cli" aria-label="SRAM PUF CLI on GitHub">↗</a></div>
+          <div class="case-head"><span class="case-index">01</span><div><p class="case-tag" data-i18n="sramTag">Individual research · Embedded hardware security</p><h3 id="sram-title">SRAM PUF CLI</h3><p class="case-summary" data-i18n="sramSummary">Testing how device count, startup sampling, and early stopping affect estimates of SRAM PUF bit mismatch rates.</p></div><a class="case-arrow" href="https://github.com/Kowntaewook/sram-puf-cli" aria-label="SRAM PUF CLI on GitHub">↗</a></div>
           <dl class="case-grid">
-            <div><dt data-i18n="why">Why</dt><dd data-i18n="sramWhy">I wanted to find a sampling plan that estimates SRAM PUF bit mismatch rates with fewer readings, without assuming that a correction learned on one dataset works on another.</dd></div>
-            <div><dt data-i18n="evidence">Evidence</dt><dd data-i18n="sramEvidence">I reanalysed public STM32 and XMC4500 startup records and fixed an XMC2015-trained correction before testing it on 50 TalTech chips. In 50,000 resamples of TalTech P6, uncorrected RMSE was 0.0474 percentage points; automatic correction raised it to 0.3799.</dd></div>
-            <div><dt data-i18n="judgment">Judgment</dt><dd data-i18n="sramJudgment">The correction increased error on the external chip data, so I did not treat it as transferable. I compared sampling plans using both estimation error and the rate of exceeding the error target, keeping each dataset's assumptions separate.</dd></div>
-            <div><dt data-i18n="outcome">Outcome & lesson</dt><dd data-i18n="sramOutcome">The CLI and reports make the comparisons reproducible. Under a stated STM32 cost model, a 30-board, three-reading design reduced projected cost by 35.2% against a 48-board acquisition and adaptive-estimation baseline. These public-data simulations do not establish key security or performance on unseen hardware.</dd></div>
+            <div><dt data-i18n="why">Why</dt><dd data-i18n="sramWhy">My interest in device-unique hardware fingerprints led to a practical question: how few devices and startup readings are enough to estimate one measure of SRAM PUF reliability under a limited budget? Public records let me study this without building or measuring new chips.</dd></div>
+            <div><dt data-i18n="evidence">Evidence</dt><dd data-i18n="sramEvidence">I recomputed public records from 84 STM32 boards and XMC4500 chips. With 144 readings, balanced scheduling reduced STM32 RMSE by 4.48% against a workload-matched schedule. An XMC2015-trained correction fixed before obtaining the TalTech measurements then raised P6 RMSE from 0.0474 to 0.3799 percentage points in resampling of 50 chips.</dd></div>
+            <div><dt data-i18n="judgment">Judgment</dt><dd data-i18n="sramJudgment">The TalTech result did not support transferring that correction to a new chip family. I evaluated point error and target-exceedance rates separately by dataset. In XMC2016 early-stop trials, an uncalibrated ±1.96 standard-error interval covered only 88.85%, so I tested calibration by stopping point.</dd></div>
+            <div><dt data-i18n="outcome">Outcome & lesson</dt><dd data-i18n="sramOutcome">The CLI and reports preserve methods and failed cases. Under a specified STM32 acquisition model, a 30-board × 3-reading design reduced projected cost by 35.2% against a 48-board adaptive baseline; stop-calibrated XMC2016 intervals reached 94.95% coverage in the tested condition. Public-data resampling does not establish key security or performance on unseen chips.</dd></div>
           </dl>
-          <div class="case-links"><a href="https://github.com/Kowntaewook/sram-puf-cli" data-i18n="repoLink">Repository & documentation</a><a href="https://github.com/Kowntaewook/sram-puf-cli/blob/main/docs/taltech.md" data-i18n="sramValidationLink">External validation</a><a href="https://github.com/Kowntaewook/sram-puf-cli/blob/main/docs/efficiency.md" data-i18n="sramCostLink">Cost analysis</a></div>
+          <div class="case-links"><a href="https://github.com/Kowntaewook/sram-puf-cli" data-i18n="repoLink">Repository & documentation</a><a href="https://github.com/Kowntaewook/sram-puf-cli/blob/main/docs/taltech.md" data-i18n="sramValidationLink">External validation</a><a href="https://github.com/Kowntaewook/sram-puf-cli/blob/main/docs/efficiency.md" data-i18n="sramCostLink">Cost analysis</a><a href="https://github.com/Kowntaewook/sram-puf-cli/blob/main/docs/intervals.md" data-i18n="sramIntervalLink">Uncertainty study</a></div>
         </article>
 
         <article class="case-study" aria-labelledby="dns-title">
