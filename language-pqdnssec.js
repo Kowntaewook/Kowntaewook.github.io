@@ -62,6 +62,7 @@ const korean = {
   report40: "방문자 공인 IP 정보 노출",
   report41: "서버 측 기능 권한 검증 누락",
   report42: "JWT 토큰 타입 검증 미흡에 따른 인증 우회",
+  jiraReports: "비공개 보안 리포트 2건 제출",
 };
 
 const toggle = document.getElementById("language-toggle");
