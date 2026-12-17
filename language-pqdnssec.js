@@ -2,9 +2,14 @@ const korean = {
   skip: "본문으로 건너뛰기",
   navWork: "프로젝트", navAwards: "수상", navBlog: "블로그", navCv: "이력서 (KO)",
   heroEyebrow: "디지털 포렌식 · 보안 연구",
-  heroTitle: "흔적에서 검증 가능한 결론까지.",
-  heroLede: "경북소프트웨어마이스터고등학교에 재학 중인 권태욱입니다. 조사 도구를 만들고, 관측한 증거로 어디까지 판단할 수 있는지 검증합니다.",
+  heroTitle: "권태욱",
+  heroLede: "경북소프트웨어마이스터고등학교에 재학 중입니다. 디지털 증거를 분석하고 보안 연구에 필요한 도구를 만듭니다.",
   heroLink: "주요 프로젝트 보기 ↗",
+  interestsIndex: "현재 관심 분야", interestsTitle: "연구 관심사",
+  interestTools: "AI 보안·자동화:", interestToolsBrief: "AI를 활용한 보안 작업의 설계와 평가.",
+  interestForensics: "디지털 포렌식:", interestForensicsBrief: "휘발성 메모리와 네트워크 증거를 통한 사고 재구성.",
+  interestPq: "응용 암호:", interestPqBrief: "보안 프로토콜 검증과 양자내성 전환.",
+  interestHardware: "임베디드 하드웨어 보안:", interestHardwareBrief: "장치 고유 보안 기술의 측정 설계와 신뢰성 평가.",
   featuredTitle: "주요 프로젝트",
   featuredIntro: "네 프로젝트를 시작한 이유와 관측 근거, 그에 따른 판단을 정리했습니다.",
   why: "시작한 이유", evidence: "근거", judgment: "판단", outcome: "결론과 배운 점",
@@ -34,6 +39,7 @@ const korean = {
   apexOutcome: "프리뷰에서 사건 작업 흐름을 연결하고 릴리스별 검증 범위를 문서화했습니다. 포렌식 화면의 결과는 원본 증거까지 되짚을 수 있어야 한다는 설계 원칙을 확인했습니다.",
   repoLink: "저장소·문서", writeupLink: "프로젝트 글", repoEvidenceLink: "저장소·증거", archivedRunLink: "보관된 Recursor 실험", benchmarkLink: "메모리 벤치마크", mcpReconPaper: "MCPRecon 논문", mcpComparison: "통제된 비교 실험", releaseLink: "프리뷰 릴리스",
   moreIndex: "그 밖의 작업", moreTitle: "다른 프로젝트와 연구", moreIntro: "작은 연구와 도구, 사고 분석입니다. 방법과 한계는 링크된 기록에 정리했습니다.",
+  sramBrief: "공개 STM32·XMC4500 기동 기록으로 SRAM PUF 비트 불일치율의 측정 설계를 비교하고, TalTech 칩에서 보정 규칙이 유지되는지 검증합니다.", sramType: "임베디드 보안 · 진행 중",
   offensiveBrief: "CTFd에 새로 공개된 문제를 감지하고 분야별 AI 풀이 에이전트를 격리된 Docker 환경에서 병렬 실행하는 자동 CTF 솔버입니다. 풀이 과정과 CTFd가 승인한 결과를 기록합니다.", ctfTool: "자동 CTF 솔버",
   teslaBrief: "WOOT 2026 논문의 공개 캡처를 다시 분석했습니다. 마지막 차량 발신 뒤 수신 방향 75개 프레임과 TCP 연결 하나의 95.474초 ACK 미관측을 확인했습니다.",
   sourcePaper: "원 논문", sourceData: "공개 데이터", paperStudy: "논문 기반 분석",
@@ -56,7 +62,6 @@ const korean = {
   report40: "방문자 공인 IP 정보 노출",
   report41: "서버 측 기능 권한 검증 누락",
   report42: "JWT 토큰 타입 검증 미흡에 따른 인증 우회",
-  reportsOutro: "Bugcrowd VDP와 Flourish 프로그램에도 프로덕션 소스맵 노출을 제보했습니다. Flourish 제보는 P5 Informational로 분류되었습니다."
 };
 
 const toggle = document.getElementById("language-toggle");
@@ -69,7 +74,7 @@ function setLanguage(language) {
     element.textContent = language === "ko" ? (korean[element.dataset.i18n] ?? element.dataset.english) : element.dataset.english;
   }
   const assetRoot = document.documentElement.dataset.assetRoot ?? "./assets/";
-  document.getElementById("cv-link").href = `${assetRoot}Taewook_Kwon_CV_${language === "ko" ? "KO" : "EN"}_2026-12-15.pdf`;
+  document.getElementById("cv-link").href = `${assetRoot}Taewook_Kwon_CV_${language === "ko" ? "KO" : "EN"}_2026-12-17.pdf`;
   const portrait = document.querySelector(".portrait-frame img");
   if (portrait) portrait.alt = language === "ko" ? "권태욱의 사진" : "Portrait of Taewook Kwon";
   document.title = document.documentElement.dataset.page === "awards"

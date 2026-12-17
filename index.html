@@ -4,13 +4,13 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#080a0d" />
-  <meta name="description" content="Taewook Kwon — digital forensics, evidence-led security research, and selected projects." />
+  <meta name="description" content="Taewook Kwon — student researcher in digital forensics, security tools, and cryptographic systems." />
   <meta property="og:title" content="Taewook Kwon | Digital Forensics" />
   <meta property="og:description" content="Four selected projects and research notes in digital forensics and security." />
   <meta property="og:type" content="website" />
   <title>Taewook Kwon | Digital Forensics</title>
-  <link rel="stylesheet" href="./styles.css?v=2026-12-12-ko-type" />
-  <script src="./language-pqdnssec.js?v=2026-12-15-violetloop-copy" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=2026-12-17-intro-sram" />
+  <script src="./language-pqdnssec.js?v=2026-12-17-bio-cv" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#content" data-i18n="skip">Skip to content</a>
@@ -22,7 +22,7 @@
         <a href="./awards/" data-i18n="navAwards">Awards</a>
         <a href="https://dfir.enn.kr" data-i18n="navBlog">Blog</a>
         <a href="https://github.com/Kowntaewook">GitHub</a>
-        <a id="cv-link" href="./assets/Taewook_Kwon_CV_EN_2026-12-15.pdf" data-i18n="navCv">CV (EN)</a>
+        <a id="cv-link" href="./assets/Taewook_Kwon_CV_EN_2026-12-17.pdf" data-i18n="navCv">CV (EN)</a>
         <button id="language-toggle" class="language-toggle" type="button" aria-label="Switch to Korean" aria-pressed="false"><span class="lang-en">EN</span><span aria-hidden="true">/</span><span class="lang-ko">KO</span></button>
       </nav>
     </header>
@@ -31,11 +31,21 @@
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-copy">
           <p class="eyebrow" data-i18n="heroEyebrow">Digital forensics · Security research</p>
-          <h1 id="hero-title" data-i18n="heroTitle">From a trace to a defensible finding.</h1>
-          <p class="hero-lede" data-i18n="heroLede">I am Taewook Kwon, a student at Gyeongbuk Software Meister High School. I build investigation tools and test what the evidence can actually support.</p>
+          <h1 id="hero-title" data-i18n="heroTitle">Taewook Kwon</h1>
+          <p class="hero-lede" data-i18n="heroLede">I am a student at Gyeongbuk Software Meister High School. I investigate digital evidence and build tools for security research.</p>
           <a class="text-link" href="#work" data-i18n="heroLink">Explore selected work <span aria-hidden="true">↗</span></a>
         </div>
         <figure class="portrait-frame"><img src="./assets/portrait.jpg" width="256" height="316" alt="Portrait of Taewook Kwon" fetchpriority="high" /></figure>
+      </section>
+
+      <section class="interests" aria-labelledby="interests-title">
+        <div class="section-heading"><p class="eyebrow" data-i18n="interestsIndex">Current focus</p><div><h2 id="interests-title" data-i18n="interestsTitle">Research interests</h2></div></div>
+        <ul class="interest-list">
+          <li><strong data-i18n="interestTools">AI security &amp; automation:</strong> <span data-i18n="interestToolsBrief">Designing and evaluating AI-assisted security workflows.</span></li>
+          <li><strong data-i18n="interestForensics">Digital forensics:</strong> <span data-i18n="interestForensicsBrief">Volatile-memory and network evidence for incident reconstruction.</span></li>
+          <li><strong data-i18n="interestPq">Applied cryptography:</strong> <span data-i18n="interestPqBrief">Validating security protocols and post-quantum migration.</span></li>
+          <li><strong data-i18n="interestHardware">Embedded hardware security:</strong> <span data-i18n="interestHardwareBrief">Measurement design and reliability of device-specific security primitives.</span></li>
+        </ul>
       </section>
 
       <section class="featured" id="work" aria-labelledby="work-title">
@@ -89,6 +99,7 @@
       <section class="more-work" aria-labelledby="more-title">
         <div class="section-heading"><p class="eyebrow" data-i18n="moreIndex">Further work</p><div><h2 id="more-title" data-i18n="moreTitle">Other projects & research</h2><p data-i18n="moreIntro">Smaller studies, tools, and incident analyses. The linked records hold the methods and limitations.</p></div></div>
         <ul class="project-list">
+          <li><div><a href="https://github.com/Kowntaewook/sram-puf-cli">SRAM PUF CLI <span aria-hidden="true">↗</span></a><p data-i18n="sramBrief">Uses public STM32 and XMC4500 startup records to compare sampling designs for estimating SRAM PUF bit mismatch rates, then tests whether correction rules transfer to TalTech chips.</p></div><span class="list-type" data-i18n="sramType">Embedded security · In progress</span></li>
           <li><div><a href="https://github.com/Kowntaewook/OFFENSIVESOLVER">OFFENSIVESOLVER <span aria-hidden="true">↗</span></a><p data-i18n="offensiveBrief">An automated AI CTF solver for CTFd: it detects newly released challenges, runs category-specific solvers in isolated Docker workspaces in parallel, and records traces and CTFd-confirmed results.</p></div><span class="list-type" data-i18n="ctfTool">Automated CTF solver</span></li>
           <li><div><a href="https://github.com/Kowntaewook/tesla-lte-forensics">Tesla LTE Packet Forensics <span aria-hidden="true">↗</span></a><p data-i18n="teslaBrief">Reanalysed a WOOT 2026 paper's public captures: 75 inbound frames after the last visible vehicle packet and a 95.474-second ACK gap in one TCP stream.</p><small><a href="https://www.usenix.org/conference/woot26/presentation/bitsikas" data-i18n="sourcePaper">Source paper</a> · <a href="https://zenodo.org/records/19699793" data-i18n="sourceData">Public dataset</a></small></div><span class="list-type" data-i18n="paperStudy">Paper-based study</span></li>
           <li><div><a href="https://github.com/Kowntaewook/OSINT_PINBOARD">OSINT Pinboard <span aria-hidden="true">↗</span></a><p data-i18n="osintBrief">Compared research models GeoCLIP and PLONK on fixed public photo sets; their differing results keep location predictions as unreviewed leads.</p><small><a href="https://github.com/Kowntaewook/OSINT_PINBOARD/blob/main/docs/public-photo-v2-report.md" data-i18n="modelEvaluation">Model evaluation</a> · <a href="https://arxiv.org/abs/2309.16020" data-i18n="geoclipPaper">GeoCLIP paper</a> · <a href="https://arxiv.org/abs/2412.06781" data-i18n="plonkPaper">PLONK paper</a></small></div><span class="list-type" data-i18n="modelStudy">Model evaluation</span></li>
@@ -120,7 +131,6 @@
           <li><span>HVE-2026-0041</span><span data-i18n="report41">Missing server-side authorization check</span></li>
           <li><span>HVE-2026-0042</span><span data-i18n="report42">JWT token type validation and authentication bypass</span></li>
         </ul>
-        <p data-i18n="reportsOutro">I also reported production source map exposure through Bugcrowd VDP and the Flourish program. The Flourish report was triaged as P5 Informational.</p>
       </section>
     </main>
 
