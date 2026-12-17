@@ -1,7 +1,6 @@
 const korean = {
   skip: "본문으로 건너뛰기",
   navWork: "프로젝트", navAwards: "수상", navBlog: "블로그", navCv: "이력서 (KO)",
-  heroEyebrow: "디지털 포렌식 · 보안 연구",
   heroTitle: "권태욱",
   heroLede: "경북소프트웨어마이스터고등학교에 재학 중입니다. 디지털 증거를 분석하고 보안 연구에 필요한 도구를 만듭니다.",
   heroLink: "주요 프로젝트 보기 ↗",
