@@ -117,7 +117,7 @@ section, .page-toc, .award-group, .case-study { scroll-margin-top: 28px; }
 .award-list { list-style: none; margin: 0; padding: 0; }
 .award-list li { display: grid; grid-template-columns: minmax(0, 1fr) 210px; gap: 24px; padding: 19px 0; border-bottom: 1px solid #263038; line-height: 1.5; }
 .award-list li:first-child { padding-top: 4px; }
-.award-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+.award-list li:last-child { border-bottom: 0; padding-bottom: 12px; }
 .award-name { font-size: 16px; font-weight: 560; }
 .award-result { color: var(--soft); font-size: 16px; text-align: right; }
 .ctf-results { margin-top: 12px; }
