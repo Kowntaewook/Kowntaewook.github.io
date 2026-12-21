@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en" data-page="cv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#080a0d" />
+  <meta name="description" content="Curriculum vitae of Taewook Kwon: digital forensics, reverse engineering, and security automation." />
+  <meta property="og:title" content="CV | Taewook Kwon" />
+  <meta property="og:description" content="Education, projects, security reports, awards, activities, and technical skills." />
+  <meta property="og:type" content="website" />
+  <title>CV | Taewook Kwon</title>
+  <link rel="stylesheet" href="../styles.css?v=2026-12-21-cv-page" />
+  <script src="../language-pqdnssec.js?v=2026-12-21-cv-page" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#content" data-i18n="skip">Skip to content</a>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="identity" href="../"><strong>Taewook Kwon</strong><span lang="ko">권태욱</span></a>
+      <div class="header-controls">
+        <nav aria-label="Pages">
+          <a href="../" data-i18n="navHome">Home</a>
+          <a href="../projects/" data-i18n="navProjects">Projects</a>
+          <a href="../awards/" data-i18n="navAwards">Awards</a>
+          <a href="./" aria-current="page" data-i18n="navCv">CV</a>
+        </nav>
+        <button id="language-toggle" class="language-toggle" type="button" aria-label="EN / KO, switch to Korean" aria-pressed="false"><span class="lang-en">EN</span><span aria-hidden="true">/</span><span class="lang-ko">KO</span></button>
+      </div>
+    </header>
+
+    <main id="content" class="cv-page">
+      <header class="subpage-hero">
+        <h1 data-i18n="cvHeroTitle">CV</h1>
+        <p data-i18n="cvHeroIntro">Digital forensics · Reverse engineering · Security automation</p>
+      </header>
+
+      <nav class="page-toc" aria-labelledby="toc-title">
+        <h2 id="toc-title" data-i18n="tocTitle">On this page</h2>
+        <ol>
+          <li><a href="#profile" data-i18n="cvProfileTitle">Profile</a></li>
+          <li><a href="#education" data-i18n="cvEducationTitle">Education</a></li>
+          <li><a href="#experience" data-i18n="cvExperienceTitle">Project experience</a></li>
+          <li><a href="#disclosure" data-i18n="reportsTitle">Vulnerability reports</a></li>
+          <li><a href="#honors" data-i18n="recognitionTitle">Honors &amp; Awards</a></li>
+          <li><a href="#activities" data-i18n="cvActivitiesTitle">Activities</a></li>
+          <li><a href="#skills" data-i18n="cvSkillsTitle">Technical skills</a></li>
+        </ol>
+      </nav>
+
+      <section class="cv-section" id="profile" aria-labelledby="profile-title">
+        <h2 id="profile-title" data-i18n="cvProfileTitle">Profile</h2>
+        <p data-i18n="cvProfileText">I study digital forensics and reverse engineering, analyze traces of security incidents, and build tools that support investigations. My projects span Windows and Linux artifacts, memory forensics, vulnerability analysis, and security automation. I prioritize verifiable evidence and reproducible analysis.</p>
+        <nav class="profile-links cv-profile-links" aria-label="External profiles"><a href="https://github.com/Kowntaewook">GitHub</a><a href="https://dfir.enn.kr" data-i18n="navBlog">Blog</a></nav>
+      </section>
+
+      <section class="cv-section" id="education" aria-labelledby="education-title">
+        <h2 id="education-title" data-i18n="cvEducationTitle">Education</h2>
+        <div class="cv-education"><h3 data-i18n="cvSchool">Gyeongbuk Software Meister High School</h3><span data-i18n="cvCurrent">Current student</span><p data-i18n="cvEducationDetail">Coursework and projects focused on digital forensics, vulnerability analysis, and reverse engineering.</p></div>
+      </section>
+
+      <section class="cv-section" id="experience" aria-labelledby="experience-title">
+        <h2 id="experience-title" data-i18n="cvExperienceTitle">Project experience</h2>
+        <p data-i18n="cvExperienceIntro">A concise record of my work. Methods and evidence are documented on the Projects page and in the linked repositories.</p>
+        <ul class="cv-project-list">
+          <li><h3><a href="../projects/#sram">SRAM PUF CLI</a></h3><p data-i18n="sramSummary">Ongoing research on how device count, startup sampling, and early stopping affect estimates of SRAM PUF bit mismatch rates.</p></li>
+          <li><h3><a href="../projects/#dnssec">Post-Quantum DNSSEC Validation Path Analysis</a></h3><p data-i18n="dnsSummary">Testing what a validating resolver does with ML-DSA-44 signatures.</p></li>
+          <li><h3><a href="../projects/#mcptrace">MCPTrace</a></h3><p data-i18n="mcpSummary">A team project recovering reviewable MCP/JSON-RPC candidates from Windows and Linux memory.</p></li>
+          <li><h3><a href="../projects/#apex">APEX</a></h3><p data-i18n="apexSummary">A team-built desktop workflow from evidence registration to a reviewed report.</p></li>
+          <li><h3><a href="https://github.com/Kowntaewook/VioletLoop">VioletLoop</a></h3><p data-i18n="violetBrief">An AI purple-team exercise and validation workbench that links approved Red actions, Blue's log and alert investigation, and Purple's evidence-backed improvement and retests.</p></li>
+          <li><h3><a href="https://github.com/Kowntaewook/OFFENSIVESOLVER">OFFENSIVESOLVER</a></h3><p data-i18n="offensiveBrief">An automated AI CTF solver for CTFd: it detects newly released challenges, runs category-specific solvers in isolated Docker workspaces in parallel, and records traces and CTFd-confirmed results.</p></li>
+          <li><h3><a href="https://github.com/Kowntaewook/OSINT_PINBOARD">OSINT Pinboard</a></h3><p data-i18n="osintBrief">Compared research models GeoCLIP and PLONK on fixed public photo sets; their differing results keep location predictions as unreviewed leads.</p></li>
+          <li><h3><a href="https://github.com/Kowntaewook/tesla-lte-forensics">Tesla LTE Packet Forensics</a></h3><p data-i18n="teslaBrief">Reanalysed a WOOT 2026 paper's public captures: 75 inbound frames after the last visible vehicle packet and a 95.474-second ACK gap in one TCP stream.</p></li>
+          <li><h3><a href="https://github.com/Kowntaewook/TorsessionTrace">TorSessionTrace</a></h3><p data-i18n="torBrief">Controlled RAM captures showed that a URL or .onion string can remain in browser memory without a visit to that address.</p></li>
+          <li><h3><a href="https://github.com/Kowntaewook/IWANTGOHOME">IWANTGOHOME</a></h3><p data-i18n="iwantBrief">A local workspace for scoped security research, candidate findings, and disclosure records.</p></li>
+          <li><h3><a href="https://github.com/Kowntaewook/CVE-2026-41651-analysis">Pack2TheRoot Analysis</a></h3><p data-i18n="packBrief">Code and lab analysis of a PackageKit privilege-escalation issue, with indicators and mitigations.</p></li>
+          <li><h3><a href="https://github.com/Kowntaewook/Linux-Forensic-Scenario">Linux Forensic Scenario Analysis</a></h3><p data-i18n="linuxBrief">Reconstructed access, privilege changes, persistence, and outbound activity from a Linux host's collected artifacts.</p></li>
+        </ul>
+      </section>
+
+      <section class="cv-section" id="disclosure" aria-labelledby="disclosure-title">
+        <h2 id="disclosure-title" data-i18n="reportsTitle">Vulnerability reports</h2>
+        <p data-i18n="reportsIntro">Four HSPACE/FORGE reports were formally received by the security team. Their validity and severity assessments are still in progress.</p>
+        <p><strong>Jira:</strong> <span data-i18n="jiraReports">Two private security reports submitted</span></p>
+      </section>
+
+      <section class="cv-section" id="honors" aria-labelledby="honors-title">
+        <h2 id="honors-title" data-i18n="recognitionTitle">Honors &amp; Awards</h2>
+        <ul class="cv-honors">
+          <li><span data-i18n="a1">Joint SW Meister High School Hackathon</span><span data-i18n="a1r">Second place · 2026</span></li>
+          <li><span data-i18n="a2">Hyundai AutoEver White Hat Hacker Competition</span><span data-i18n="a2r">Excellence Award, third place · 2026</span></li>
+          <li><span data-i18n="a3">ADSA+ EXPO AI &amp; Security Convergence Ideathon</span><span data-i18n="a3r">Third place · 2026</span></li>
+          <li><span data-i18n="a4">Daegu–Gyeongbuk Cyberattack Defense Competition</span><span data-i18n="a4r">Finals, fifth place &amp; Special Award · 2026</span></li>
+          <li><span data-i18n="a5">AI Data and Information Security Alliance</span><span data-i18n="cvA5r">Chair's Award · 2026</span></li>
+        </ul>
+        <a class="text-link" href="../awards/" data-i18n="allAwards">All awards &amp; CTF results</a>
+      </section>
+
+      <section class="cv-section" id="activities" aria-labelledby="activities-title">
+        <h2 id="activities-title" data-i18n="cvActivitiesTitle">Activities</h2>
+        <ul class="cv-activities">
+          <li data-i18n="cvClub">Section lead, RCE security club at Gyeongbuk Software Meister High School.</li>
+          <li data-i18n="cvTraining">Completed Hyundai AutoEver's 2026 White Hat Hacker training program for high school students.</li>
+          <li data-i18n="cvCtf">Qualified for the Hackastra CTF 2026 finals after placing tenth in the qualifier.</li>
+        </ul>
+      </section>
+
+      <section class="cv-section" id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title" data-i18n="cvSkillsTitle">Technical skills</h2>
+        <dl class="cv-skills">
+          <div><dt data-i18n="cvSkillForensics">Digital forensics</dt><dd data-i18n="cvForensicsDetail">Windows and Linux artifacts, memory, network packets, registry, file systems, timelines, and incident analysis.</dd></div>
+          <div><dt data-i18n="cvSkillTools">Tools</dt><dd>Volatility, KAPE, RegRipper, FTK Imager, Autopsy, Wireshark, HxD.</dd></div>
+          <div><dt data-i18n="cvSkillReverse">Reverse engineering</dt><dd data-i18n="cvReverseDetail">Assembly and static analysis with IDA.</dd></div>
+          <div><dt data-i18n="cvSkillProgramming">Programming</dt><dd>C/C++, Python, PowerShell.</dd></div>
+        </dl>
+      </section>
+    </main>
+
+    <footer class="site-footer">© <span id="year">2026</span> Taewook Kwon</footer>
+  </div>
+</body>
+</html>

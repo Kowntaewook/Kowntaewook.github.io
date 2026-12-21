@@ -1,6 +1,13 @@
 const korean = {
   skip: "본문으로 건너뛰기",
-  navHome: "홈", navProjects: "프로젝트", navAwards: "수상", navBlog: "블로그", tocTitle: "목차",
+  navHome: "홈", navProjects: "프로젝트", navAwards: "수상", navCv: "이력서", navBlog: "블로그", tocTitle: "목차",
+  cvHeroTitle: "이력서", cvHeroIntro: "디지털 포렌식 · 리버스 엔지니어링 · 보안 자동화",
+  cvProfileTitle: "소개", cvProfileText: "디지털 포렌식과 리버스 엔지니어링을 중심으로 학습하며, 침해 사고의 흔적을 분석하고 조사 과정을 돕는 도구를 만듭니다. Windows·Linux 아티팩트와 메모리 분석, 취약점 분석, 보안 자동화 프로젝트를 수행했습니다. 추측보다 확인 가능한 증거와 재현 가능한 과정을 우선합니다.",
+  cvEducationTitle: "학력", cvSchool: "경북소프트웨어마이스터고등학교", cvCurrent: "재학 중", cvEducationDetail: "디지털 포렌식, 취약점 분석, 리버스 엔지니어링 중심의 학습과 프로젝트를 수행합니다.",
+  cvExperienceTitle: "주요 프로젝트", cvExperienceIntro: "프로젝트 경험을 간단히 정리했습니다. 자세한 방법과 근거는 프로젝트 페이지와 연결된 저장소에 있습니다.",
+  cvActivitiesTitle: "활동", cvClub: "경북소프트웨어마이스터고등학교 RCE 전공동아리 과장.", cvTraining: "현대오토에버 2026 화이트해커 양성교육 수료.", cvCtf: "Hackastra CTF 2026 예선 10위로 본선에 진출했습니다.",
+  cvSkillsTitle: "기술 역량", cvSkillForensics: "디지털 포렌식", cvForensicsDetail: "Windows·Linux 아티팩트, 메모리, 네트워크 패킷, 레지스트리, 파일 시스템, 타임라인, 침해 사고 분석.", cvSkillTools: "주요 도구", cvSkillReverse: "리버스 엔지니어링", cvReverseDetail: "Assembly와 IDA를 활용한 정적 분석.", cvSkillProgramming: "프로그래밍",
+  cvA5r: "의장상 · 2026",
   projectsHeroTitle: "프로젝트", projectsHeroIntro: "대표 사례 네 건의 진행 이유와 근거, 판단을 자세히 정리하고 다른 프로젝트도 함께 모았습니다.",
   featuredPreviewIntro: "대표 프로젝트 네 건을 골랐습니다. 자세한 근거와 결론은 프로젝트 페이지에서 볼 수 있습니다.",
   allProjects: "전체 프로젝트 보기",
@@ -83,6 +90,8 @@ function setLanguage(language) {
   const page = document.documentElement.dataset.page;
   document.title = page === "awards"
     ? (language === "ko" ? "수상 및 대회 | 권태욱" : "Honors & Awards | Taewook Kwon")
+    : page === "cv"
+      ? (language === "ko" ? "이력서 | 권태욱" : "CV | Taewook Kwon")
     : page === "projects"
       ? (language === "ko" ? "프로젝트 | 권태욱" : "Projects | Taewook Kwon")
       : (language === "ko" ? "권태욱 | 디지털 포렌식" : "Taewook Kwon | Digital Forensics");
