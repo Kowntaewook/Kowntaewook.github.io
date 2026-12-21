@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en" data-page="projects">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#080a0d" />
+  <meta name="description" content="Projects and research by Taewook Kwon in digital forensics and security." />
+  <meta property="og:title" content="Projects | Taewook Kwon" />
+  <meta property="og:description" content="Selected case studies and other projects in digital forensics and security." />
+  <meta property="og:type" content="website" />
+  <title>Projects | Taewook Kwon</title>
+  <link rel="stylesheet" href="../styles.css?v=2026-12-21-nav-toc" />
+  <script src="../language-pqdnssec.js?v=2026-12-21-nav-toc" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#content" data-i18n="skip">Skip to content</a>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="identity" href="../"><strong>Taewook Kwon</strong><span lang="ko">권태욱</span></a>
+      <div class="header-controls">
+        <nav aria-label="Pages">
+          <a href="../" data-i18n="navHome">Home</a>
+          <a href="./" aria-current="page" data-i18n="navProjects">Projects</a>
+          <a href="../awards/" data-i18n="navAwards">Awards</a>
+        </nav>
+        <button id="language-toggle" class="language-toggle" type="button" aria-label="EN / KO, switch to Korean" aria-pressed="false"><span class="lang-en">EN</span><span aria-hidden="true">/</span><span class="lang-ko">KO</span></button>
+      </div>
+    </header>
+
+    <main id="content" class="projects-page">
+      <header class="subpage-hero">
+        <h1 data-i18n="projectsHeroTitle">Projects</h1>
+        <p data-i18n="projectsHeroIntro">Four selected case studies with methods, evidence, and judgments, followed by other projects and research.</p>
+      </header>
+
+      <nav class="page-toc" aria-labelledby="toc-title">
+        <h2 id="toc-title" data-i18n="tocTitle">On this page</h2>
+        <ol>
+          <li><a href="#work" data-i18n="featuredTitle">Selected projects</a></li>
+          <li><a href="#sram">SRAM PUF CLI</a></li>
+          <li><a href="#dnssec">Post-Quantum DNSSEC</a></li>
+          <li><a href="#mcptrace">MCPTrace</a></li>
+          <li><a href="#apex">APEX</a></li>
+          <li><a href="#more-work" data-i18n="moreTitle">Other projects &amp; research</a></li>
+        </ol>
+      </nav>
+
+      <section class="featured" id="work" aria-labelledby="work-title">
+        <div class="section-heading"><h2 id="work-title" data-i18n="featuredTitle">Selected projects</h2><p data-i18n="featuredIntro">Four projects, each told through the question, the evidence, and the judgment it led to.</p></div>
+
+        <article class="case-study" id="sram" aria-labelledby="sram-title">
+          <div class="case-head"><span class="case-index">01</span><div><h3 id="sram-title">SRAM PUF CLI</h3><p class="case-summary" data-i18n="sramSummary">Ongoing research on how device count, startup sampling, and early stopping affect estimates of SRAM PUF bit mismatch rates.</p></div></div>
+          <dl class="case-grid">
+            <div><dt data-i18n="why">Why</dt><dd data-i18n="sramWhy">My interest in device-unique hardware fingerprints led to a practical question: how few devices and startup readings are enough to estimate one measure of SRAM PUF reliability under a limited budget? Public records let me study this without building or measuring new chips.</dd></div>
+            <div><dt data-i18n="evidence">Evidence</dt><dd data-i18n="sramEvidence">I recomputed public records from 84 STM32 boards and XMC4500 chips. With 144 readings, balanced scheduling reduced STM32 RMSE by 4.48% against a workload-matched schedule. An XMC2015-trained correction fixed before obtaining the TalTech measurements then raised P6 RMSE from 0.0474 to 0.3799 percentage points in resampling of 50 chips.</dd></div>
+            <div><dt data-i18n="judgment">Judgment</dt><dd data-i18n="sramJudgment">The TalTech result did not support transferring that correction to a new chip family. I evaluated point error and target-exceedance rates separately by dataset. In XMC2016 early-stop trials, an uncalibrated ±1.96 standard-error interval covered only 88.85%, so I tested calibration by stopping point.</dd></div>
+            <div><dt data-i18n="outcome">Outcome & lesson</dt><dd data-i18n="sramOutcome">The CLI and reports preserve methods and failed cases. Under a specified STM32 acquisition model, a 30-board × 3-reading design reduced projected cost by 35.2% against a 48-board adaptive baseline; stop-calibrated XMC2016 intervals reached 94.95% coverage in the tested condition. Public-data resampling does not establish key security or performance on unseen chips.</dd></div>
+          </dl>
+          <div class="case-links"><a href="https://github.com/Kowntaewook/sram-puf-cli" data-i18n="repoLink">Repository & documentation</a><a href="https://github.com/Kowntaewook/sram-puf-cli/blob/main/docs/taltech.md" data-i18n="sramValidationLink">External validation</a><a href="https://github.com/Kowntaewook/sram-puf-cli/blob/main/docs/efficiency.md" data-i18n="sramCostLink">Cost analysis</a><a href="https://github.com/Kowntaewook/sram-puf-cli/blob/main/docs/intervals.md" data-i18n="sramIntervalLink">Uncertainty study</a></div>
+        </article>
+
+        <article class="case-study" id="dnssec" aria-labelledby="dns-title">
+          <div class="case-head"><span class="case-index">02</span><div><h3 id="dns-title">Post-Quantum DNSSEC Validation Path Analysis</h3><p class="case-summary" data-i18n="dnsSummary">Testing what a validating resolver does with ML-DSA-44 signatures.</p></div></div>
+          <dl class="case-grid">
+            <div><dt data-i18n="why">Why</dt><dd data-i18n="dnsWhy">A resolver's AD bit alone does not explain how a post-quantum signature was handled. I wanted a record of the wire response, resolver behavior, and an independent check of the signed data.</dd></div>
+            <div><dt data-i18n="evidence">Evidence</dt><dd data-i18n="dnsEvidence">In the archived PowerDNS Recursor 5.5 RC1 run, valid ML-DSA-44 returned NOERROR + AD and invalid ML-DSA-44 returned SERVFAIL. Ten sampled links from the root to the test zone passed independent verification; packet captures, logs, and file hashes are archived.</dd></div>
+            <div><dt data-i18n="judgment">Judgment</dt><dd data-i18n="dnsJudgment">I matched client packets to Recursor logs and checked signatures separately. In a controlled mixed-signature lab, one valid signature was enough for acceptance; both invalid signatures were rejected. This is consistent with DNSSEC's any-valid-path rule.</dd></div>
+            <div><dt data-i18n="outcome">Outcome & lesson</dt><dd data-i18n="dnsOutcome">This Recursor version validated and rejected ML-DSA-44 signatures in the tested cases. The classical links above the test zone mean the result does not establish an end-to-end post-quantum chain or reveal the resolver's exact internal choice.</dd></div>
+          </dl>
+          <div class="case-links"><a href="https://github.com/Kowntaewook/Post-Quantum-DNSSEC-Validation-Path-Analysis" data-i18n="repoEvidenceLink">Repository & evidence</a><a href="https://github.com/Kowntaewook/Post-Quantum-DNSSEC-Validation-Path-Analysis/tree/main/measurements/2026-12-07-recursor-run-47736295446" data-i18n="archivedRunLink">Archived Recursor run</a></div>
+        </article>
+
+        <article class="case-study" id="mcptrace" aria-labelledby="mcp-title">
+          <div class="case-head"><span class="case-index">03</span><div><h3 id="mcp-title">MCPTrace</h3><p class="case-summary" data-i18n="mcpSummary">A team project recovering reviewable MCP/JSON-RPC candidates from Windows and Linux memory.</p></div></div>
+          <dl class="case-grid">
+            <div><dt data-i18n="why">Why</dt><dd data-i18n="mcpWhy">MCPRecon had already shown that MCP activity can be reconstructed from volatile memory. After analyzing its public RAM sample, our team asked how to export byte-verifiable candidates and scan coverage directly from a Volatility 3 plugin.</dd></div>
+            <div><dt data-i18n="evidence">Evidence</dt><dd data-i18n="mcpEvidence">Three fresh Windows RAM captures included known SDK traffic and deliberately unsent MCP-shaped objects. All 1,339 exported records were checked against process memory at their reported addresses, including their lengths and SHA-256 hashes.</dd></div>
+            <div><dt data-i18n="judgment">Judgment</dt><dd data-i18n="mcpJudgment">The unsent controls were also recovered. We therefore report a memory artifact as a candidate, keep ambiguous protocol signals visible, and avoid inferring transmission or tool execution from the recovered object alone.</dd></div>
+            <div><dt data-i18n="outcome">Outcome & lesson</dt><dd data-i18n="mcpOutcome">The plugin exports reproducible evidence and scan limits for review. The benchmark measures a small controlled fixture, so it is not a general detection rate. I designed the extraction feature and validated it on real RAM images.</dd></div>
+          </dl>
+          <div class="case-links"><a href="https://github.com/Kowntaewook/MCPTrace" data-i18n="repoLink">Repository & documentation</a><a href="https://dfrws.org/presentation/with-or-without-logs-reconstructing-model-context-protocol-activity-from-volatile-memory/" data-i18n="mcpReconPaper">MCPRecon paper</a><a href="https://github.com/Kowntaewook/MCPTrace/blob/research/isdfs-mcprecon-comparison/validation/mcprecon_comparison/README.md" data-i18n="mcpComparison">Controlled comparison</a></div>
+        </article>
+
+        <article class="case-study" id="apex" aria-labelledby="apex-title">
+          <div class="case-head"><span class="case-index">04</span><div><h3 id="apex-title">APEX</h3><p class="case-summary" data-i18n="apexSummary">A team-built desktop workflow from evidence registration to a reviewed report.</p></div></div>
+          <dl class="case-grid">
+            <div><dt data-i18n="why">Why</dt><dd data-i18n="apexWhy">I wanted an investigation workflow where evidence registration, analysis, search, timelines, and reporting remain connected in one Korean-friendly desktop application.</dd></div>
+            <div><dt data-i18n="evidence">Evidence</dt><dd data-i18n="apexEvidence">The team released a v0.2.2 preview for Windows x64 and both Mac architectures. Release records include build provenance, checksums, app startup checks, and an end-to-end review of the UI and analysis engine.</dd></div>
+            <div><dt data-i18n="judgment">Judgment</dt><dd data-i18n="apexJudgment">I designed the overall architecture and built the core analysis engine around source locators, immutable context snapshots, integrity checks, and explicit report review. Extracted candidates stay separate from analyst-approved findings.</dd></div>
+            <div><dt data-i18n="outcome">Outcome & lesson</dt><dd data-i18n="apexOutcome">The preview supports a connected case workflow and documents what was tested in each release. A useful forensic interface has to preserve the path from a displayed result back to its source evidence.</dd></div>
+          </dl>
+          <div class="case-links"><a href="https://github.com/APEX-digital-forensic-tool/APEX_Digital_Forensic_Tool" data-i18n="repoLink">Repository & documentation</a><a href="https://github.com/APEX-digital-forensic-tool/APEX_Digital_Forensic_Tool/releases/tag/v0.2.2" data-i18n="releaseLink">Preview release</a></div>
+        </article>
+      </section>
+
+      <section class="more-work" id="more-work" aria-labelledby="more-title">
+        <div class="section-heading"><h2 id="more-title" data-i18n="moreTitle">Other projects &amp; research</h2><p data-i18n="moreIntro">Additional tools, studies, and incident analyses. The linked records hold the methods and limitations.</p></div>
+        <ul class="project-list">
+          <li><div><a href="https://github.com/Kowntaewook/VioletLoop">VioletLoop</a><p data-i18n="violetBrief">An AI purple-team exercise and validation workbench that links approved Red actions, Blue's log and alert investigation, and Purple's evidence-backed improvement and retests.</p><small><a href="https://kwontaewook.tistory.com/172" data-i18n="writeupLink">Project write-up</a></small></div></li>
+          <li><div><a href="https://github.com/Kowntaewook/OFFENSIVESOLVER">OFFENSIVESOLVER</a><p data-i18n="offensiveBrief">An automated AI CTF solver for CTFd: it detects newly released challenges, runs category-specific solvers in isolated Docker workspaces in parallel, and records traces and CTFd-confirmed results.</p></div></li>
+          <li><div><a href="https://github.com/Kowntaewook/tesla-lte-forensics">Tesla LTE Packet Forensics</a><p data-i18n="teslaBrief">Reanalysed a WOOT 2026 paper's public captures: 75 inbound frames after the last visible vehicle packet and a 95.474-second ACK gap in one TCP stream.</p><small><a href="https://www.usenix.org/conference/woot26/presentation/bitsikas" data-i18n="sourcePaper">Source paper</a> · <a href="https://zenodo.org/records/19699793" data-i18n="sourceData">Public dataset</a></small></div></li>
+          <li><div><a href="https://github.com/Kowntaewook/OSINT_PINBOARD">OSINT Pinboard</a><p data-i18n="osintBrief">Compared research models GeoCLIP and PLONK on fixed public photo sets; their differing results keep location predictions as unreviewed leads.</p><small><a href="https://github.com/Kowntaewook/OSINT_PINBOARD/blob/main/docs/public-photo-v2-report.md" data-i18n="modelEvaluation">Model evaluation</a> · <a href="https://arxiv.org/abs/2309.16020" data-i18n="geoclipPaper">GeoCLIP paper</a> · <a href="https://arxiv.org/abs/2412.06781" data-i18n="plonkPaper">PLONK paper</a></small></div></li>
+          <li><div><a href="https://github.com/Kowntaewook/TorsessionTrace">TorSessionTrace</a><p data-i18n="torBrief">Controlled RAM captures showed that a URL or .onion string can remain in browser memory without a visit to that address.</p></div></li>
+          <li><div><a href="https://github.com/Kowntaewook/IWANTGOHOME">IWANTGOHOME</a><p data-i18n="iwantBrief">A local workspace for scoped security research, candidate findings, and disclosure records.</p></div></li>
+          <li><div><a href="https://github.com/Kowntaewook/CVE-2026-41651-analysis">Pack2TheRoot Analysis</a><p data-i18n="packBrief">Code and lab analysis of a PackageKit privilege-escalation issue, with indicators and mitigations.</p></div></li>
+          <li><div><a href="https://github.com/Kowntaewook/Linux-Forensic-Scenario">Linux Forensic Scenario Analysis</a><p data-i18n="linuxBrief">Reconstructed access, privilege changes, persistence, and outbound activity from a Linux host's collected artifacts.</p></div></li>
+          <li><div><a href="https://dfir.enn.kr/" data-i18n="ctfWritingTitle">CTF write-ups &amp; technical notes</a><p data-i18n="ctfWritingBrief">On my blog, I publish CTF write-ups that explain the artifacts I examined, the hypotheses I tested, and the steps behind each solution.</p></div></li>
+          <li class="research-note"><div><span class="project-name" data-i18n="jitTitle">Browser JIT memory baseline</span><p data-i18n="jitBrief">Ongoing Windows memory study comparing Edge/V8 and Firefox/SpiderMonkey captures. Firefox candidates recur, but the non-JIT control is still missing; no JIT-specific conclusion yet.</p></div></li>
+        </ul>
+      </section>
+
+    </main>
+    <footer class="site-footer">© <span id="year">2026</span> Taewook Kwon</footer>
+  </div>
+</body>
+</html>

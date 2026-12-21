@@ -1,6 +1,10 @@
 const korean = {
   skip: "본문으로 건너뛰기",
-  navWork: "프로젝트", navAwards: "수상", navBlog: "블로그", navCv: "이력서 (KO)",
+  navHome: "홈", navProjects: "프로젝트", navAwards: "수상", navBlog: "블로그", tocTitle: "목차",
+  projectsHeroTitle: "프로젝트", projectsHeroIntro: "대표 사례 네 건의 진행 이유와 근거, 판단을 자세히 정리하고 다른 프로젝트도 함께 모았습니다.",
+  featuredPreviewIntro: "대표 프로젝트 네 건을 골랐습니다. 자세한 근거와 결론은 프로젝트 페이지에서 볼 수 있습니다.",
+  allProjects: "전체 프로젝트 보기",
+  awards2026Title: "2026년 수상", awards2025Title: "2025년 수상",
   heroTitle: "권태욱",
   heroLede: "경북소프트웨어마이스터고등학교에 재학 중입니다. 디지털 증거를 분석하고 보안 연구에 필요한 도구를 만듭니다.",
   heroLink: "주요 프로젝트 보기",
@@ -13,7 +17,7 @@ const korean = {
   featuredIntro: "네 프로젝트를 시작한 이유와 관측 근거, 그에 따른 판단을 정리했습니다.",
   why: "시작한 이유", evidence: "근거", judgment: "판단", outcome: "결론과 배운 점",
   sramTag: "개인 연구 · 임베디드 하드웨어 보안",
-  sramSummary: "장치 수, 부팅 기록 배정, 조기 종료가 SRAM PUF 비트 불일치율 추정에 미치는 영향을 검증합니다.",
+  sramSummary: "진행 중인 연구로, 장치 수와 부팅 기록 배정, 조기 종료가 SRAM PUF 비트 불일치율 추정에 미치는 영향을 검증합니다.",
   sramWhy: "장치 고유 하드웨어 지문의 안정성을 제한된 예산으로 어떻게 평가할지 궁금했습니다. 새로운 칩을 제작하거나 측정하지 않고 공개 기동 기록으로 필요한 장치 수와 반복 측정 횟수를 연구했습니다.",
   sramEvidence: "STM32 보드 84대와 XMC4500의 공개 기록을 재계산했습니다. 144회 판독에서 균형 배정은 일별 작업량을 맞춘 대조 일정 대비 STM32 RMSE를 4.48% 줄였습니다. TalTech 자료를 받기 전에 고정한 XMC2015 보정을 칩 50개에 적용했을 때 P6 RMSE는 0.0474%p에서 0.3799%p로 커졌습니다.",
   sramJudgment: "TalTech 결과는 그 보정 규칙을 다른 칩에 그대로 적용할 근거가 없음을 보여줬습니다. 자료별로 추정 오차와 목표 초과율을 나눠 평가했습니다. XMC2016 조기 종료에서는 보정하지 않은 ±1.96 표준오차 구간의 포함률이 88.85%여서 종료 대수별 구간 보정을 검증했습니다.",
@@ -26,13 +30,13 @@ const korean = {
   dnsJudgment: "클라이언트 패킷과 Recursor 로그를 연결하고 서명을 별도로 검증했습니다. 통제된 혼합 서명 실험에서는 유효 서명이 하나면 수락하고 모두 무효이면 거부했습니다. 이는 DNSSEC의 유효 경로 하나 수락 규칙과 일치합니다.",
   dnsOutcome: "시험한 조건에서 이 Recursor 버전은 ML-DSA-44 서명을 검증하고 무효 서명을 거부했습니다. 테스트 존 상위 체인은 기존 알고리즘이므로 전체 경로의 양자내성을 입증하거나 내부의 정확한 선택 경로를 단정하지는 않습니다.",
   mcpTag: "팀 프로젝트 · 메모리 포렌식",
-  mcpSummary: "Windows·Linux 메모리에서 검토 가능한 MCP/JSON-RPC 메시지 후보를 복구합니다.",
+  mcpSummary: "Windows·Linux 메모리에서 검토 가능한 MCP/JSON-RPC 메시지 후보를 복구하는 팀 프로젝트입니다.",
   mcpWhy: "MCPRecon은 휘발성 메모리에서 MCP 활동을 재구성할 수 있음을 이미 보여줬습니다. 공개 RAM 샘플을 분석한 뒤, 우리 팀은 Volatility 3 플러그인에서 원본 바이트와 대조할 수 있는 후보 및 검색 범위를 직접 내보내는 방법을 연구했습니다.",
   mcpEvidence: "공식 SDK 통신과 일부러 전송하지 않은 MCP 형태 객체를 포함한 Windows RAM 이미지 3개로 검증했습니다. 내보낸 레코드 1,339건의 길이·SHA-256 해시·가상 주소를 실제 프로세스 메모리와 대조했습니다.",
   mcpJudgment: "전송하지 않은 대조 객체도 복구됐습니다. 따라서 메모리 아티팩트는 후보로 표시하고, 프로토콜 분류가 모호하면 그대로 남기며, 발견한 객체만으로 전송이나 도구 실행을 추정하지 않습니다.",
   mcpOutcome: "플러그인은 원본과 검색 한계를 포함한 재검토 가능한 결과를 내보냅니다. 벤치마크는 작은 통제 환경의 결과이며 일반적인 탐지율은 아닙니다. 저는 추출 기능을 설계하고 실제 RAM 이미지로 검증했습니다.",
   apexTag: "팀 프로젝트 · 포렌식 플랫폼",
-  apexSummary: "증거 등록부터 검토된 보고서까지 이어지는 로컬 데스크톱 분석 흐름입니다.",
+  apexSummary: "팀이 개발한 로컬 데스크톱 도구로, 증거 등록부터 검토된 보고서까지 분석 흐름을 연결합니다.",
   apexWhy: "증거 등록, 분석, 검색, 타임라인과 보고서 작성을 한국어 친화적인 한 데스크톱 앱에서 연결하고 싶었습니다.",
   apexEvidence: "팀은 Windows x64와 두 Mac 아키텍처용 v0.2.2 프리뷰를 배포했습니다. 릴리스에는 빌드 출처, 체크섬, 앱 기동 확인, 화면과 분석 엔진의 연동 점검 기록이 있습니다.",
   apexJudgment: "저는 전체 구조를 설계하고 핵심 분석 엔진을 개발했습니다. 원본 위치, 불변 분석 컨텍스트, 무결성 검사와 명시적 보고서 검토를 중심에 두고 추출된 후보와 분석자가 승인한 판단을 구분했습니다.",
@@ -74,14 +78,17 @@ function setLanguage(language) {
   for (const element of elements) {
     element.textContent = language === "ko" ? (korean[element.dataset.i18n] ?? element.dataset.english) : element.dataset.english;
   }
-  const assetRoot = document.documentElement.dataset.assetRoot ?? "./assets/";
-  document.getElementById("cv-link").href = `${assetRoot}Taewook_Kwon_CV_${language === "ko" ? "KO" : "EN"}_2026-12-17.pdf`;
   const portrait = document.querySelector(".portrait-frame img");
   if (portrait) portrait.alt = language === "ko" ? "권태욱의 사진" : "Portrait of Taewook Kwon";
-  document.title = document.documentElement.dataset.page === "awards"
+  const page = document.documentElement.dataset.page;
+  document.title = page === "awards"
     ? (language === "ko" ? "수상 및 대회 | 권태욱" : "Honors & Awards | Taewook Kwon")
-    : (language === "ko" ? "권태욱 | 디지털 포렌식" : "Taewook Kwon | Digital Forensics");
-  toggle.setAttribute("aria-label", language === "ko" ? "Switch to English" : "Switch to Korean");
+    : page === "projects"
+      ? (language === "ko" ? "프로젝트 | 권태욱" : "Projects | Taewook Kwon")
+      : (language === "ko" ? "권태욱 | 디지털 포렌식" : "Taewook Kwon | Digital Forensics");
+  document.querySelector(".header-controls nav").setAttribute("aria-label", language === "ko" ? "페이지" : "Pages");
+  document.querySelector(".profile-links")?.setAttribute("aria-label", language === "ko" ? "외부 프로필" : "External profiles");
+  toggle.setAttribute("aria-label", language === "ko" ? "EN / KO, 영어로 전환" : "EN / KO, switch to Korean");
   toggle.setAttribute("aria-pressed", String(language === "ko"));
   try { localStorage.setItem("portfolio-language", language); } catch { /* Storage may be disabled. */ }
 }
