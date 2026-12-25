@@ -74,6 +74,7 @@ const korean = {
   report41: "서버 측 기능 권한 검증 누락",
   report42: "JWT 토큰 타입 검증 미흡에 따른 인증 우회",
   jiraReports: "비공개 보안 리포트 2건 제출",
+  ghsaReport: "비공개 보안 제보 1건이 관리자에게 수용됨(공개 전)",
 };
 
 const toggle = document.getElementById("language-toggle");
@@ -99,10 +100,16 @@ function setLanguage(language) {
   document.querySelector(".profile-links")?.setAttribute("aria-label", language === "ko" ? "외부 프로필" : "External profiles");
   toggle.setAttribute("aria-label", language === "ko" ? "EN / KO, 영어로 전환" : "EN / KO, switch to Korean");
   toggle.setAttribute("aria-pressed", String(language === "ko"));
-  try { localStorage.setItem("portfolio-language", language); } catch { /* Storage may be disabled. */ }
 }
 
-let savedLanguage = "en";
-try { savedLanguage = localStorage.getItem("portfolio-language") === "ko" ? "ko" : "en"; } catch { /* Storage may be disabled. */ }
+let savedLanguage = "ko";
+try {
+  const preference = localStorage.getItem("portfolio-language-preference");
+  if (preference === "en" || preference === "ko") savedLanguage = preference;
+} catch { /* Storage may be disabled. */ }
 setLanguage(savedLanguage);
-toggle.addEventListener("click", () => setLanguage(document.documentElement.lang === "ko" ? "en" : "ko"));
+toggle.addEventListener("click", () => {
+  const language = document.documentElement.lang === "ko" ? "en" : "ko";
+  setLanguage(language);
+  try { localStorage.setItem("portfolio-language-preference", language); } catch { /* Storage may be disabled. */ }
+});
